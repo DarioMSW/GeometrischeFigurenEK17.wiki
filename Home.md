@@ -5,7 +5,8 @@ Im Menu findest du eine Übersicht über alle geometrischen Figuren.
 Wähle oben rechts "New Page" und erstelle eine Seite für deine Figur. Folgende Eigenschaften müssen auf deiner Seite mindestens ersichtlich sein:
 * Ein Bild der Figur
 * Berechnung Umfang
-* Berechnung Fläche
+* Berechnung Fläche (oder Oberfläche bei Körpern)
+* Berechnung Volumen (bei Körpern)
 
 ### Markdown
 Wie kann hier geschrieben werden? Studiere hier die Regeln: [Markdown](https://guides.github.com/features/mastering-markdown/)
