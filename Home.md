@@ -12,7 +12,7 @@ Wähle oben rechts "New Page" und erstelle eine Seite für deine Figur. Folgende
   * In welchen Grössen kommt die Figur in der echten Welt vor?
 
 ### Markdown
-Wie kann hier geschrieben werden? Studiere hier die Regeln: [Markdown](https://guides.github.com/features/mastering-markdown/)
+Wie kann hier geschrieben werden? Studiere hier die Regeln: [Markdown](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Wie-Funktioniert-Markdown)
 
 ### Figuren
 * Rechteck
