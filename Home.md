@@ -7,6 +7,7 @@ Wähle oben rechts "New Page" und erstelle eine Seite für deine Figur. Folgende
 * Berechnung Umfang
 * Berechnung Fläche (oder Oberfläche bei Körpern)
 * Berechnung Volumen (bei Körpern)
+* Berechnung der Diagonalen oder Höhe (Wo möglich)
 * Anwendungsbeispiele
   * Wo kommt die Figur in der echten Welt vor?
   * In welchen Grössen kommt die Figur in der echten Welt vor?
