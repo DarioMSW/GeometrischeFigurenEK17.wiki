@@ -66,3 +66,11 @@ So kann Code angezeigt werden:
 Mein Code...
 Noch mehr Code...
 ```
+
+# Emoji
+So können Emojis gemacht werden:
+```
+:confused:
+```
+:confused:
+Hier eine komplette [Liste](https://gist.github.com/rxaviers/7360908).
