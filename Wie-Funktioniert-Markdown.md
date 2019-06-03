@@ -1,8 +1,8 @@
 # Text
 ```
-Text kann einfach geschrieben werden. Hier in **fett** und hier *italic*. **Fett und *italic* können auch kombiniert werden**.
+Text kann einfach geschrieben werden. Hier in **fett** und hier *italic*. **Fett und *italic* können auch kombiniert werden.**
 ```
-Text kann einfach geschrieben werden. Hier in **fett** und hier *italic*. **Fett und *italic* können auch kombiniert werden**.
+Text kann einfach geschrieben werden. Hier in **fett** und hier *italic*. **Fett und *italic* können auch kombiniert werden.**
 
 # Titel
 Titel werden mit '#' geschrieben:
