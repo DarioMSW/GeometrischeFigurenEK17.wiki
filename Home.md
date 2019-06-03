@@ -7,6 +7,7 @@ Wähle oben rechts "New Page" und erstelle eine Seite für deine Figur. Folgende
 * Berechnung Umfang
 * Berechnung Fläche (oder Oberfläche bei Körpern)
 * Berechnung Volumen (bei Körpern)
+* Anwendungsbeispiele: wo kommt die Figur in der echten Welt vor?
 
 ### Markdown
 Wie kann hier geschrieben werden? Studiere hier die Regeln: [Markdown](https://guides.github.com/features/mastering-markdown/)
