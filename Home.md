@@ -2,4 +2,27 @@
 Im Menu findest du eine Übersicht über alle geometrischen Figuren.
 
 ## Aufgabe
-Wähle oben rechts "New Page" und erstelle eine Seite für deine Figur...
+Wähle oben rechts "New Page" und erstelle eine Seite für deine Figur. Folgende Eigenschaften müssen auf deiner Seite mindestens ersichtlich sein:
+* Ein Bild der Figur
+* Berechnung Umfang
+* Berechnung Fläche
+
+### Markdown
+Wie kann hier geschrieben werden? Studiere hier die Regeln: [Markdown](https://guides.github.com/features/mastering-markdown/)
+
+### Figuren
+* Rechteck
+* Quader
+* Quadrat
+* Würfel
+* Parallelogramm
+* Raute (Rhombus)
+* Trapez
+* Drachenviereck
+* Rechtwinkliges Dreieck
+* Dreieck
+* Kreis
+* Kugel
+* Kegel
+* Zylinder
+* Pyramide
