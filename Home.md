@@ -15,6 +15,9 @@ Wähle oben rechts "New Page" und erstelle eine Seite für deine Figur. Folgende
 ### Markdown
 Wie kann hier geschrieben werden? Studiere hier die Regeln: [Markdown](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Wie-Funktioniert-Markdown)
 
+### Formeln
+Formeln sollen so eingefügt werden, dass sie mit [wolframalpha](https://www.wolframalpha.com/) kompatibel sind.
+
 ### Figuren
 * Rechteck
 * Quader
