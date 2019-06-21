@@ -62,7 +62,7 @@ Bilder können einfach per URL eingefügt werden:
 ```
 ![Ein Flugzeug](https://aviationhumor.net/wp-content/uploads/2014/10/trust-me-im-an-engineer.jpg)
 
-# Code
+# Formeln und Code
 So kann Code angezeigt werden:
 ```
     ```
