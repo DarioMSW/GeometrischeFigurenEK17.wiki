@@ -33,4 +33,4 @@ Formeln sollen so eingefügt werden, dass sie mit [wolframalpha](https://www.wol
 * Kugel (Jason)
 * Kegel (Piragas)
 * Zylinder (Emine)
-* Pyramide
+* Pyramide (Dario)
