@@ -1,7 +1,7 @@
 # Rechteck (Nico)
 ![Rechteck](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rectangle.svg/1200px-Rectangle.svg.png)
 ## Umfang 
-![Umfang Rechteck](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/1200px-Rectangle.svg.pdf)
+![Umfang Rechteck](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Umfang%20Rechteck.png)
 ```
 U = 2a + 2b
 ```
