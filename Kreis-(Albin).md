@@ -6,6 +6,7 @@ r = Radius
 d = Durchmesser
 A = Fläche
 U = Umfang
+b = Kreisbogen
 
 ## Formel Radius
 
@@ -39,7 +40,13 @@ U = 2 *  π * r
 ```
 ![umfang](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/umfang%20(2).png)
 
+## Formel Kreisausschnitt
+```
+b/U = α/360
 
+
+```
+![Kreisbogen](https://www.frustfrei-lernen.de/images/mathematik/kreisauschnitt-kreissektor.jpg)
 
 ## Berechne Radius
 ```
