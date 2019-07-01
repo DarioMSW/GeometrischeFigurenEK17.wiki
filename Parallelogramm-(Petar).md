@@ -7,7 +7,7 @@ Parallelogramme sind spezielle Trapeze und zweidimensionale Parallelepipede. Rec
 
 ## Bild
 ![Parallelogramm](https://www.schullv.de/resources/images/mathe/desktop/parallelogramm_A_und_U_spk.png)
-![Parallelogramm Animation](https://upload.wikimedia.org/wikipedia/commons/2/27/Parallelogram_area_animated.gif)
+
 
 ## Berechnungen
 ### Umfang
@@ -30,6 +30,7 @@ hb: Länge [m]
 ```
 
 ![Fläche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/PEP%20fl%C3%A4che.png)
+![Parallelogramm Animation](https://upload.wikimedia.org/wikipedia/commons/2/27/Parallelogram_area_animated.gif)
 
 
 ### Höhe
