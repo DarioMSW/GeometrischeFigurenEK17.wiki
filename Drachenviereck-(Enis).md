@@ -24,7 +24,7 @@ e & f= Diagonale
 A = e * f / 2 
 ```
 ## Diagonale
-![Drachenviereck](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/drachenviereck-diagonale.png)
+![Drachenviereck](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/drache%20alles.PNG)
 ### Diagonale f berechnen
 
 ```
