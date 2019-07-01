@@ -3,13 +3,13 @@
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Sphere_wireframe_10deg_6r.svg/1024px-Sphere_wireframe_10deg_6r.svg.png)
 
 ## Formeln
-### Kugelradius- und Durchmesser
+### Kugeldurchmesser
 #### Formel:
 ```
-r = d/2
+d = 2 * r
 ```
 ```
-d = 2r
+r = Radius
 ```
 ![](https://www.kapiert.de/media/image/76F559F1/7903A403/F4EF99F2/E140E316.png)
 
