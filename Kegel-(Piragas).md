@@ -1,11 +1,11 @@
 
 # Kegel(piri)
 
-![Bildergebnis fÃ¼r kegel formel](https://i.pinimg.com/originals/8c/30/70/8c3070791f1759ce8a26ad4ca8debcf4.png)
+![Bildergebnis fÃ¼r kegel geometrie](https://www.nienhuis.com/de/cmsdata/artikelen/fotos/4/0/400_018812/400_018812_main_or_1.jpg.img?w=800&h=800)
 
 Hier die Formeln für den Kegel
 ```
-Umfang U=2*phi*r
+Umfang U=2*phi*r (siehe 
 Grundfläche  G = phi*r^2
 Seitenlinie s=sqrt(2) r^2 + h^2
 Mantlfläche M= phi *r*s
