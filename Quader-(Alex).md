@@ -4,24 +4,27 @@
 ### Umfang
 ![Umfang](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/umfang%20Quader.png)
 ```
+Umfang[m]
 u = 4a + 4b + 4c
 ```
 ### Oberfläche
 ![Oberfläche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Oberfläche%20Quader%202.png)
 ```
+Oberfläche[m^2]
 O = 2 * (rot + blau + orange)
 O = 2 * (a * b + b * c + a * c) 
 ```
 ### Volumen
 ![Volumen](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Volumen%20Quader.png)
 ```
+Volumen[m^3]
 V = a * b * c
 ```
 ### Diogonale
 ![diagonale](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/diagonale%20Quader.png)
 ```
 e = diagonale vom Rechteck (a und b)
-d = diagonale
+d = diagonale[m]
 e = (a^2 * b^2) sqrt[2]
 d = (c^2 * e^2) sqrt[2]
 ``` 
