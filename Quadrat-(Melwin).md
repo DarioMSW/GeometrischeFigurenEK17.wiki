@@ -51,14 +51,18 @@ Ein Quadrat besitzt eine Diagonale d von 25cm. Wie gross ist die Fläche A, ange
 Lösung Aufgabe 1:
 
 Geg.: A = 75cm^2
+
 Ges.: a
+
 
 a = &#8730;A = &#8730;75cm^2 = **8.66cm**
 
 Lösung Aufgabe 2:
 
 Geg.: d = 25cm
+
 Ges.: A
+
 
 a = d / &#8730;2 = 25cm / &#8730;2 = 17.68cm
 
