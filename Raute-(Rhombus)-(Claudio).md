@@ -9,33 +9,33 @@ Die Summe aller Winkel beträgt 360°. Die Summe der benachbarten Winkel beträg
 
 ![Bild einer Raute mit eingezeichneten durchmessern, seiten und höhe](https://www.cnc-lehrgang.de/typo3temp/fl_realurl_image/rhombus-dc.jpg)
 ## Formeln
-Formeln zum Umfang:
+Formeln zum Umfang [m]:
 ~~~
 U = 4*l 
 U = (b*4) / sin(α)
 U = (b*4) / sin(β)
 ~~~
-Formeln zur Fläche:
+Formeln zur Fläche [m^2]:
 ~~~
 A = (e * f)/2
 A = l * b
 A = l^2 * sin(α)
 A = l^2 sin(β)
 ~~~
-Formeln zu den Diagonalen:
+Formeln zu den Diagonalen [m]:
 ~~~
 e = 2*l*cos(α/2) = 2*l*sin(β/2)
 e = 2 * (l^2 - (f^2)/2)^1/2
 f = 2*l*sin(α/2) = 2*l*cos(β/2)
 f = 2 * (l^2 - (e^2)/2)^1/2
 ~~~
-Formeln zur Höhe
+Formeln zur Höhe [m]:
 ~~~
 b = A / l
 b = sin(α) * a
 b = sin(β) * a
 ~~~
-Formeln zur (Seiten)Länge:
+Formeln zur (Seiten)Länge [m]:
 ~~~
 l = A/b 
 l = ((e+f/2)^2)^1/2
