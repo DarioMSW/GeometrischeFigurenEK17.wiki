@@ -12,7 +12,7 @@
 ~~~
 Umfang:  U = a + a + a + a = 4a
 Oberfläche:  A = a * a = a2
-Diagonale: d = a  *  ![https://wikimedia.org/api/rest_v1/media/math/render/svg/b4afc1e27d418021bf10898eb44a7f5f315735ff](https://wikimedia.org/api/rest_v1/media/math/render/svg/b4afc1e27d418021bf10898eb44a7f5f315735ff)
+Diagonale: d = a  * sqrt(2)
 Höhe: h = a 
 ~~~
 
