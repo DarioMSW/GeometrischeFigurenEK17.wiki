@@ -51,3 +51,16 @@ Geben sie die Lösung in 3 signifikanten stellen.
 Formel:Grundfläche  G = phi*r^2
 Lösung: 50.3cm^2 
 ```
+## Aufgabe Mantelfläche
+```
+Benutze zur Hilfe die Formeln 
+Berechne die Mantelflöche.
+Der Radius beträgt 4cm
+Die Seitenlinie beträgt = 5cm
+Geben sie die Lösung in 3 signifikanten stellen.
+```
+## Lösung zur Aufgabe Mantelfläche
+```
+Formel: Mantlfläche M= phi *r*s
+Lösung: 62.8cm^2
+```
