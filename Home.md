@@ -27,7 +27,7 @@ Formeln sollen so eingefügt werden, dass sie mit [wolframalpha](https://www.wol
 * Raute (Rhombus) (Claudio) ok
 * Trapez (Daniel) ok
 * Parallelviereck (Enis) ok
-* Rechtwinkliges Dreieck (Andreas)
+* Rechtwinkliges Dreieck (Andreas) ok
 * **Dreieck (Michel)**
 * Kreis (Albin) ok
 * Kugel (Jason) ok
