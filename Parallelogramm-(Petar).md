@@ -1,5 +1,9 @@
 # Parallelogramm (Petar)
 
+Ein Parallelogramm (von altgriechisch παραλληλό-γραμμος paralleló-grammos „von zwei Parallelenpaaren begrenzt“) oder Rhomboid (rautenähnlich) ist ein konvexes ebenes Viereck, bei dem gegenüberliegende Seiten parallel sind.
+
+Parallelogramme sind spezielle Trapeze und zweidimensionale Parallelepipede. Rechteck, Raute (Rhombus) und Quadrat sind Spezialfälle des Parallelogramms. 
+
 ## Bild
 ![Parallelogramm](https://www.schullv.de/resources/images/mathe/desktop/parallelogramm_A_und_U_spk.png)
 
@@ -24,3 +28,6 @@
 
 ### In welcher grösse kommt die Figur in der echten Welt vor?
 Gross und Klein
+
+
+![Romboid](https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Romboid_not.png/800px-Romboid_not.png)
