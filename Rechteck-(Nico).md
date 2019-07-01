@@ -25,7 +25,7 @@ Es gibt sie zwischen 32 und 75 Zoll.
 Fussballfeld:
 Das kleinste mögliche Fußballfeld nach den Regeln ist 90 Meter lang und 45 Meter breit, das größtmögliche darf bis zu 120 Meter x 90 Meter groß sein. 
 
-![Fussballfeld Letzigrund]/https://static.az-cdn.ch/__ip/gMJ_aVjjhDLDWjCb8GxjCUo5-L0/5041eafb6e6aadd8891f2e57b5f3d38ba309a6d9/remote.adjust.rotate=0&remote.size.w=2240&remote.size.h=1488&local.crop.h=1259&local.crop.w=2240&local.crop.x=0&local.crop.y=74&r=1,n-large-16x9-far)
+![Fussballfeld Letzigrund](/https://static.az-cdn.ch/__ip/gMJ_aVjjhDLDWjCb8GxjCUo5-L0/5041eafb6e6aadd8891f2e57b5f3d38ba309a6d9/remote.adjust.rotate=0&remote.size.w=2240&remote.size.h=1488&local.crop.h=1259&local.crop.w=2240&local.crop.x=0&local.crop.y=74&r=1,n-large-16x9-far)
 
 ## Aufgaben zum Rechteck
 
