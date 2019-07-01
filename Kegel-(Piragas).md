@@ -33,6 +33,12 @@ Volumen V= 1/3 * g*h=1/3*phi*r^2*h
 ```
 Umfang U=2*phi*r (siehe Albin Formel Kreis)
 ```
+## Anwendung
+![die Anwendung](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/anwendungsbeeispiele.PNG)
+```
+Im Alltag sehen sie Markierungskegel oft in Baustellen.
+Eine Normale Markierungskegelgrösse beträgt 50cm. 
+```
 ## Aufgabe Grundfläche
 ```
 Benutze zur Hilfe die Formeln 
