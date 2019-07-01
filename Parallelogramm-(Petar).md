@@ -4,6 +4,7 @@ Parallelogramme sind spezielle Trapeze und zweidimensionale Parallelepipede. Rec
 
 ## Bild
 ![Parallelogramm](https://www.schullv.de/resources/images/mathe/desktop/parallelogramm_A_und_U_spk.png)
+![Parallelogramm Animation](https://upload.wikimedia.org/wikipedia/commons/2/27/Parallelogram_area_animated.gif)
 
 ## Berechnungen
 ### Umfang
