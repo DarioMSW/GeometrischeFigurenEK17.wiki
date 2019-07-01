@@ -23,10 +23,12 @@ Parallelogramme sind spezielle Trapeze und zweidimensionale Parallelepipede. Rec
 * Paralell-Scheibenwischer
 * Hubarbeitsbühne
 * Pantograph
+* Treppengeländer
 * Komische Tischformen
 
 ### In welcher grösse kommt die Figur in der echten Welt vor?
 Gross und Klein
 
-
+![Anwendung](http://www.mathematische-basteleien.de/parallelogramm36.jpg)
+![Anwendung](http://www.mathematische-basteleien.de/parallelogramm37.jpg)
 ![Romboid](https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Romboid_not.png/800px-Romboid_not.png)
