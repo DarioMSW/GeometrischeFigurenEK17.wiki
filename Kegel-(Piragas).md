@@ -5,7 +5,8 @@
 
 Hier die Formeln für den Kegel
 ```
-Umfang U=2*phi*r (siehe 
+Umfang U=2*phi*r (siehe Albin Formel Kreis)
+
 Grundfläche  G = phi*r^2
 Seitenlinie s=sqrt(2) r^2 + h^2
 Mantlfläche M= phi *r*s
