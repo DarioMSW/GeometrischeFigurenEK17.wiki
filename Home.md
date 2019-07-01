@@ -26,7 +26,7 @@ Formeln sollen so eingefügt werden, dass sie mit [wolframalpha](https://www.wol
 * Parallelogramm (Petar)
 * Raute (Rhombus) (Claudio)
 * Trapez (Daniel)
-* Drachenviereck (Enis)
+* Parallelviereck (Enis)
 * Rechtwinkliges Dreieck (Andreas)
 * Dreieck (Michel)
 * Kreis (Albin)
