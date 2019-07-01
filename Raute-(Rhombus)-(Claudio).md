@@ -46,6 +46,7 @@ l = ((e+f/2)^2)^1/2
 ## Vorkommen und Grössen in der echten Welt
 ### Rautendach
 Der Rautendach erlaubt Gebäuden mit einem quadratischen Grundriss einen Dach mit 45° versetzte Dachschrägen zu haben.
+
 ![Bild eines Rauten Dachs](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Dortmund-100706-15343-Marienkirche.jpg/170px-Dortmund-100706-15343-Marienkirche.jpg)
 
 
