@@ -30,4 +30,3 @@ Gross und Klein
 
 
 ![Romboid](https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Romboid_not.png/800px-Romboid_not.png)
-![dog](https://media1.tenor.com/images/51afc54ca2b09e516851244b3cdde33b/tenor.gif?itemid=10898159)
