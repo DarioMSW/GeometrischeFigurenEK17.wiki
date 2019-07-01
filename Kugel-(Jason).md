@@ -2,7 +2,7 @@
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Sphere_wireframe_10deg_6r.svg/1024px-Sphere_wireframe_10deg_6r.svg.png)
 
-## Formeln und Berechnungen
+## Formeln
 ### Kugelradius- und Durchmesser
 #### Formel:
 ```
@@ -19,9 +19,9 @@ d = 2r
 U = 2 * π * r
 ```
 ```
-* U = Umfang
-* π = Kreiszahl
-* r = Radius
+U = Umfang 
+π = Kreiszahl (3.14159)
+r = Radius 
 ```
 
 ### Oberfläche
@@ -30,9 +30,9 @@ U = 2 * π * r
 O = 4 * π * r^2
 ```
 ```
-* O = Oberfläche
-* π = Kreiszahl
-* r = Radius
+O = Oberfläche
+π = Kreiszahl (3.14159)
+r = Radius
 ```
 
 ### Volumen
@@ -41,17 +41,9 @@ O = 4 * π * r^2
 V = 4/3 * π * r^3
 ```
 ```
-* V = Volumen
-* π = Kreiszahl
-* r = Radius
-```
-#### Berechnung:
-
-```
-* "π" ist die Kreiszahl (3.14159)
-* "r" ist der Radius der Kugel
-* "O" ist die Oberfläche der Kugel
-* "V" ist das Volumen der Kugel
+V = Volumen
+π = Kreiszahl (3.14159)
+r = Radius
 ```
 
 ## Aufgaben zur Kugel
@@ -59,11 +51,32 @@ V = 4/3 * π * r^3
 #### Gegeben ist ein Radius von 3cm. Berechne die Oberfläche.
 ```
 O = 4 * π * r^2
-O = 4 * 
+O = 4 * π * (3cm)^2
+O = 113.1cm²
+```
+```
+O = Oberfläche
+π = Kreiszahl (3.14159)
+r = Radius = 3cm
 ```
 
 ### Volumen berechnen
 #### Gegeben ist ein Durchmesser von 8m. Berechne das Volumen.
+```
+r = d/2
+r = 8m/2
+r = 4m
+```
+```
+V = 4/3 * π * r^3
+V = 4/3 * π * (4m)^3
+V = 268.08m³
+```
+```
+V = Volumen
+π = Kreiszahl (3.14159)
+r = Radius = 4m
+```
 
 ## Anwendungsbeispiele
 ### Beispiele wo Kugeln zu finden sind:
