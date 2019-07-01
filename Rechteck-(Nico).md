@@ -3,17 +3,17 @@
 ## Umfang 
 ![Umfang Rechteck](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Umfang%20Rechteck.png)
 ```
-U = 2a + 2b
+U/m = 2a/m + 2b/m
 ```
 ## Fläche 
 ![Fläche Rechteck](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Fl%C3%A4che%20Rechteck.png)
 ```
-A = a * b
+A/m^2 = a/m * b/m
 ```
 ## Diagonale
 ![Diagonale Rechteck](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Diagonale%20Rechteck.png)
 ```
-d = sqrt((a^2) + (b^2))
+d/m = sqrt((a^2)/m + (b^2)/m)
 ```
 ## Anwendung 
 
