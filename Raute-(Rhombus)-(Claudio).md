@@ -5,8 +5,9 @@
 
 ### Was ist eine Raute(Rhombus)?
 Unter einer Raute versteht man ein Viereck mit gleich langen Seiten, und zwei gleiche Stumpfe- wie zwei gleiche Spitzewinkel.
-DIe Diagonalen sind stets Senkrecht zu einander. Die Distanz zum Schnittpunkt beträgt die hälfte der Diagonalen.
+DIe Diagonalen sind stets Senkrecht zu einander. Der Schnittpunkt bildet immer den Mittelpunkt der Figur. Die Diagonalen zerlegen den Rhombus in zwei gleichschenklige Dreiecke oder vier Rechtwinklige Dreiecke.
 Die Raute ist somit ein bessonderes Parellogramm. Sind beide Diagonalen gleich lang, so wird die Raute zu einem Quadrat.
+Die Summe aller Winkel beträgt 360°. Die Summe der benachbarten Winkel beträgt immer 180°. Dabei sind die gegenüberligenden Winkel gleich gross.
 
 ![Bild einer Raute mit eingezeichneten durchmessern, seiten und höhe](https://www.cnc-lehrgang.de/typo3temp/fl_realurl_image/rhombus-dc.jpg)
 ## Formeln
@@ -47,7 +48,32 @@ l = ((e+f/2)^2)^1/2
 ### Rautendach
 Der Rautendach erlaubt Gebäuden mit einem quadratischen Grundriss einen Dach mit 45° versetzte Dachschrägen zu haben.
 
-![Bild eines Rauten Dachs](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Dortmund-100706-15343-Marienkirche.jpg/170px-Dortmund-100706-15343-Marienkirche.jpg)
+Sonst wir die Raute oft für Parketierungen, oder Muster an Textilien, Sybole oder Wappen verwendet.
+
+![Bild eines Rautendachs](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Dortmund-100706-15343-Marienkirche.jpg/170px-Dortmund-100706-15343-Marienkirche.jpg)
 
 
+## Aufgaben zur Raute(Rhombus)
+1) Wir wollen ein ähnlichen Rautendach wie im obigen Bild berechnen. Als erstes wollen wir die Winkel bestimmen. Über den Fenster soll der Winkel 45° betragen. Wie lautet demnach der Stumpfewinkel β und der Spitze Winkel α?
 
+2) Nun wollen wir die Fläche Rautendach ermitteln. 
+Die Seiten des Grundrisses Betragen 12m. Die lange Diagonale beträgt 20m.
+
+
+## Lösung zu den Aufgaben
+1) 
+~~~
+φ = 45°
+360° = φ + 2 * β => (360° - φ) / 2 = 158°
+α = 180° - β = 180° - 158° = 22°
+~~~
+Die Winkel α & β betragen 22° und 158°.
+
+2)
+~~~
+α = 45°; β = 135°; s = 12m; e = 20m
+
+f = ((s^2+s^2)^1/2 = ((12^2+12^2)^1/2 = 12.5m
+A = (e*f)/2 = (20m*12.5m)/2 = 125m^2
+~~~
+Die Fläche beträgt 125m^2
