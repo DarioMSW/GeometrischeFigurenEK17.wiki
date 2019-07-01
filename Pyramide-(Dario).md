@@ -12,3 +12,5 @@ V: Volumen
 a: Grundseite
 h: Höhe
 ```
+
+![Keine Pyramide](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/IMG_20190615_060849.jpg)
