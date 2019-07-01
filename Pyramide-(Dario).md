@@ -9,7 +9,7 @@ u = 4a
 ### Oberfläche
 ```
 Oberfläche[m^2]
-ha = Höhe vom Dreieck
+ha = Höhe vom Dreieck[m]
 ha = sqrt[(h^2 + (s/2)^2)]
 O = a^2 + 2*(a * ha)
 ```
