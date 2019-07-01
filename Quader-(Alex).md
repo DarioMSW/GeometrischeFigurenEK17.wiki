@@ -36,6 +36,12 @@ Höhe: 50 cm
 ## Beispielaufgaben
 
 ### Aufgaben
+Masse Truhe
+Truhe
+Breite: 90 cm  
+Tiefe: 50 cm  
+Höhe: 50 cm
+
 1) Berechne das Volumen der Truhe
 2) Berechne die Diagonale der Truhe
 
