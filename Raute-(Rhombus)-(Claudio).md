@@ -1,5 +1,3 @@
-
-
 # Raute (Rhombus) Claudio
 
 
@@ -54,9 +52,10 @@ Sonst wir die Raute oft für Parketierungen, oder Muster an Textilien, Sybole od
 
 
 ## Aufgaben zur Raute(Rhombus)
-1) Wir wollen ein ähnlichen Rautendach wie im obigen Bild berechnen. Als erstes wollen wir die Winkel bestimmen. Über den Fenster soll der Winkel 45° betragen. Wie lautet demnach der Stumpfewinkel β und der Spitze Winkel α?
+1) Wir wollen ein ähnlichen Rautendach wie im obigen Bild berechnen. 
+Als erstes wollen wir die Winkel bestimmen. Der Winkel über den Fenster soll 45° betragen. Wie lautet demnach der Stumpfewinkel β und der Spitze Winkel α?
 
-2) Nun wollen wir die Fläche Rautendach ermitteln. 
+2) Nun wollen wir die Fläche des Rautendachs ermitteln. 
 Die Seiten des Grundrisses Betragen 12m. Die lange Diagonale beträgt 20m.
 
 
