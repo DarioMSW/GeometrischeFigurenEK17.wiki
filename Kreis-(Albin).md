@@ -77,3 +77,5 @@ Ein Runder Tisch
 ![Runder Tisch](https://www.viadurini.de/data/prod/img/tavolo-allungabile-tondo-in-legno-dal-design-moderno-upama.jpg)
 Eine Runde Wanduhr
 ![Wanduhr](https://image.brigitte.de/11539358/large1x1-622-622/20d66ed5f3d7d7529acc9ebc3a6e5278/QC/zeitumstellung-bild.jpg)
+Naätürlich auch das Rad!
+![Rad](https://www.zbl.ch/sites/default/files/u802/Blog/Bild%20Rad.jpg)
