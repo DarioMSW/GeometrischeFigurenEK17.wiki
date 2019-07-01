@@ -44,3 +44,21 @@ Gross und Klein
 * d) a=74mm; b=3,6cm
 
 ### Aufgabe 2:
+2.Berechne den Flächeninhalt eines Parallelogramms mit angegebener Höhenlänge und Seitenlänge.
+a) a=7dm; h=18dm
+b) b=5mm; h=38mm
+c) a=6dm; h=5,4m
+d) b=4,4cm; h=9mm
+
+## Lösungen
+### Aufgabe 1:
+a) u=34cm
+b) u=20,4cm
+c) u=15km
+d) u=22cm
+
+### Aufgabe 2:
+2.a) A=126dm2
+b) A=190mm^2
+c) A=324dm^2
+d) A=396mm^2
