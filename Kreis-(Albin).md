@@ -5,15 +5,15 @@
 
 ![Kreis](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/kreisnue.png)
 
-r = Radius
+r = Radius [m]
 
-d = Durchmesser
+d = Durchmesser [m]
 
-A = Fläche
+A = Fläche [m^2]
 
-U = Umfang
+U = Umfang [m]
 
-b = Kreisbogen
+b = Kreisbogen [m] 
 
 ## Formel Radius
 
