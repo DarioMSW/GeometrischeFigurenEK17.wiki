@@ -3,7 +3,7 @@
 
 ![Kreis](http://supremum.de/wp-content/uploads/2016/02/Kreis-281x300.png)
 
-#Berechne Radius
+#Formel Radius
 
 ```
 r = d / 2
@@ -11,7 +11,7 @@ r = d / 2
 ```
 ![Radius](https://www.frustfrei-lernen.de/images/mathematik/kreisberechnung-radius-durchmesser.jpg)
 
-#Berechne Durchmesser
+#Formel Durchmesser
 
 ```
 d = r * 2
@@ -19,7 +19,7 @@ d = r * 2
 ```
 ![Durchmesser](https://rechneronline.de/pi/img/v/kreis-durchmesser.png)
 
-#Berechne Fläche
+#Formel Fläche
 
 ```
 A = r^2 *  π
@@ -27,7 +27,7 @@ A = r^2 *  π
 ```
 ![Fläche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/kreisflache%20(2).png)
 
-#Berechne Umfang
+#Formel Umfang
 
 ```
 U = 2 *  π * r
@@ -40,6 +40,13 @@ d = Durchmesser
 A = Fläche
 U = Umfang
 
+#Berechne Radius
+```
+d= 11cm
+
+r = d / 2
+r= 11cm /2 = 5.5cm
+```
 
 Anwendungsbeispiel
 ![Runder Tisch](https://www.viadurini.de/data/prod/img/tavolo-allungabile-tondo-in-legno-dal-design-moderno-upama.jpg)
