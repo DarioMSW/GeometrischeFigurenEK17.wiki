@@ -1,4 +1,4 @@
-[Hier zum Video](https://studmswch-my.sharepoint.com/:v:/r/personal/albin_fazliji_stud_msw_ch/Documents/..MSW/Berufsschule/ET/Kreisvideo.mp4?csf=1&e=eYgwxM)
+[Hier zum Video](https://studmswch-my.sharepoint.com/:v:/g/personal/albin_fazliji_stud_msw_ch/EfvZijtJNWZLkGp6qn_H5gEBKcuMzPb-XUOBLDYascee6Q?e=dAkEVE)
 
 # Kreis (Albin)
 
