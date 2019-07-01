@@ -1,0 +1,16 @@
+![Trapez](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Trapez_%28allgemein%29_m.svg/1280px-Trapez_%28allgemein%29_m.svg.png)
+
+# Formeln
+
+### Flächeninhalt = **A** = 
+((a+c)/2) * h
+### Umfang = **U** =
+ a+b+c+d
+### **Höhe** = **h** = 	
+(2*A)/(a+c) **=** b * sin γ **=** b * sin β **=** d * sin δ **=** d * sin α
+
+
+# Anwendungsbeispiele
+### Wo kommt die Figur in der echten Welt vor?
+Beim Zirkus
+### In welcher Grössen kommt die Figur in der echten Welt vor?
