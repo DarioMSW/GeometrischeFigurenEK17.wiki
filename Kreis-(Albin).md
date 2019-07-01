@@ -2,10 +2,15 @@
 
 
 ![Kreis](http://supremum.de/wp-content/uploads/2016/02/Kreis-281x300.png)
+
 r = Radius
+
 d = Durchmesser
+
 A = Fläche
+
 U = Umfang
+
 b = Kreisbogen
 
 ## Formel Radius
