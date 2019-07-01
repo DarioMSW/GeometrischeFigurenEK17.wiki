@@ -23,7 +23,7 @@ V = a * b * c
 ### Diogonale
 ![diagonale](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/diagonale%20Quader.png)
 ```
-e = diagonale vom Rechteck (a und b)
+e = diagonale vom Rechteck[m] (a und b)
 d = diagonale[m]
 e = (a^2 * b^2) sqrt[2]
 d = (c^2 * e^2) sqrt[2]
