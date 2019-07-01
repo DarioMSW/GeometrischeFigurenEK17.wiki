@@ -25,7 +25,7 @@ A = e * f / 2
 ```
 ## Diagonale
 ### Diagonale f berechnen
-![Drachenviereck](https://assets.serlo.org/legacy/58c7c18482df8_6f2ee4fcdf835b01d63b5e1d874b9e8c6554dd76.png)
+![Drachenviereck](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/drachenviereck-diagonale.png)
 ```
 f1 = sqrt[(b^2 ) - ( (e/2)^2)]
 
