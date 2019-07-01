@@ -48,10 +48,10 @@ Berechne den Umfang eines Parallelogramms mit den angegebenen Seitenlängen.
 
 ### Aufgabe 2:
 Berechne den Flächeninhalt eines Parallelogramms mit angegebener Höhenlänge und Seitenlänge.
-* a) a=7dm; h=18dm
-* b) b=5mm; h=38mm
-* c) a=6dm; h=5,4m
-* d) b=4,4cm; h=9mm
+* a) a=7dm; ha=18dm
+* b) b=5mm; hb=38mm
+* c) a=6dm; ha=5,4m
+* d) b=4,4cm; hb=9mm
 
 ## Lösungen
 ### Aufgabe 1:
@@ -61,7 +61,7 @@ Berechne den Flächeninhalt eines Parallelogramms mit angegebener Höhenlänge u
 * d) u=22cm
 
 ### Aufgabe 2:
-* a) A=126dm2
+* a) A=126dm^2
 * b) A=190mm^2
 * c) A=324dm^2
 * d) A=396mm^2
