@@ -29,10 +29,10 @@ Höhe: 138.75 m
 ## Beispielaufgaben
 ### Aufgaben
 Masse Cheops Pyramide:
-
+```
 Basismass: 230.35 m
 Höhe: 138.75 m
-
+```
 1) Berechnen Sie das Volumen der Cheops Pyramide
 2) Berechnen Sie die Oberfläche der Pyramide
 
