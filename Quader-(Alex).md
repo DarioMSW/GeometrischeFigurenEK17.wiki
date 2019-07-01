@@ -6,7 +6,7 @@
 ![Umfang](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/umfang%20Quader.png)
 ```
 Umfang[m]
-u = 4a + 4b + 4c
+u = 2a + 2b
 ```
 ### Oberfläche
 ![Oberfläche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Oberfläche%20Quader%202.png)
