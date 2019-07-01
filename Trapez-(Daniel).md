@@ -29,10 +29,10 @@ b = 10cm
 d = 8cm
 A = 67.54cm
 
-* Wie gross ist c?
 * Wie gross ist h?
+* Wie gross ist der Winkel-α?
 
 # Lösungen
 
-* (c = 5.00cm)
 * h = 7.95cm
+* α = 83.3°
