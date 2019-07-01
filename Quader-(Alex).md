@@ -29,3 +29,14 @@ Höhe: 50 cm
 ![Truhe](https://www.ikea.com/PIAimages/0626829_PE693013_S5.JPG?f=s)
 
 ## Beispielaufgaben
+
+### Aufgaben
+1) Berechne das Volumen der Truhe
+2) Berechne die Diagonale der Truhe
+
+### Lösungen
+```
+1) a * b * c = 90 cm * 50 cm * 50 cm = 225'000 cm^3
+2) e = (a^2 * b^2) sqrt[2] = (50^2 cm^2 * 50^2 cm^2) sqrt[2] = 70.71 cm
+   d = (c^2 * e^2) sqrt[2] = 
+
