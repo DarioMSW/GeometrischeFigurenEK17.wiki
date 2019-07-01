@@ -4,33 +4,36 @@
 ![Kreis](http://supremum.de/wp-content/uploads/2016/02/Kreis-281x300.png)
 
 #Berechne Radius
-![Radius](https://www.frustfrei-lernen.de/images/mathematik/kreisberechnung-radius-durchmesser.jpg)
+
 ```
 r = d / 2
 
 ```
+![Radius](https://www.frustfrei-lernen.de/images/mathematik/kreisberechnung-radius-durchmesser.jpg)
 
 #Berechne Durchmesser
-![Durchmesser](https://rechneronline.de/pi/img/v/kreis-durchmesser.png)
+
 ```
 d = r * 2
 
 ```
+![Durchmesser](https://rechneronline.de/pi/img/v/kreis-durchmesser.png)
 
 #Berechne Fläche
-![Fläche](file:///C:/Users/Administrator/OneDrive%20-%20MSW-Winterthur/Bilder/kreisflache.png)
+
 ```
 A = r^2 *  π
 
 ```
+![Fläche](file:///C:/Users/Administrator/OneDrive%20-%20MSW-Winterthur/Bilder/kreisflache.png)
 
 #Berechne Umfang
-![umfang](https://rechneronline.de/pi/img/v/kreis-umfang.png)
+
 ```
 U = 2 *  π * r
 
 ```
-
+![umfang](https://rechneronline.de/pi/img/v/kreis-umfang.png)
 
 r = Radius
 d = Durchmesser
