@@ -1,4 +1,4 @@
-**Kreis (Albin)**
+# Kreis (Albin)
 
 
 ![Kreis](http://supremum.de/wp-content/uploads/2016/02/Kreis-281x300.png)
@@ -7,7 +7,7 @@ d = Durchmesser
 A = Fläche
 U = Umfang
 
-#Formel Radius
+## Formel Radius
 
 ```
 r = d / 2
@@ -15,7 +15,7 @@ r = d / 2
 ```
 ![Radius](https://www.frustfrei-lernen.de/images/mathematik/kreisberechnung-radius-durchmesser.jpg)
 
-#Formel Durchmesser
+## Formel Durchmesser
 
 ```
 d = r * 2
@@ -23,7 +23,7 @@ d = r * 2
 ```
 ![Durchmesser](https://rechneronline.de/pi/img/v/kreis-durchmesser.png)
 
-#Formel Fläche
+## Formel Fläche
 
 ```
 A = r^2 *  π
@@ -31,7 +31,7 @@ A = r^2 *  π
 ```
 ![Fläche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/kreisflache%20(2).png)
 
-#Formel Umfang
+## Formel Umfang
 
 ```
 U = 2 *  π * r
@@ -41,7 +41,7 @@ U = 2 *  π * r
 
 
 
-#Berechne Radius
+## Berechne Radius
 ```
 d= 11cm
 
@@ -49,7 +49,7 @@ r = d / 2
 r= 11cm /2 = 5.5cm
 ```
 
-#Berechne Umfang
+## Berechne Umfang
 ```
 Kreisdurchmesser = 28cm
 
