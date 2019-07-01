@@ -5,8 +5,10 @@
 
 ### Flächeninhalt = **A** = 
 ```((a+c)/2) * h```
+*(beigefarbene eingezeichnete Fläche)*
 ### Umfang = **U** =
 ```a+b+c+d```
+*(Dicke schwarze Umrahmungslinie)*
 ### **Höhe** = **h** = 	
 ```(2*A)/(a+c) = b * sin γ = b * sin β = d * sin δ = d * sin α```
 
