@@ -4,8 +4,16 @@
 
 ## Formeln und Berechnungen
 
-### Radius einer Kugel
+### Radius und Durchmesser einer Kugel
 ![](https://www.kapiert.de/media/image/76F559F1/7903A403/F4EF99F2/E140E316.png)
+Kugelradius
+```
+r
+```
+Kugeldurchmesser
+```
+d = 2r
+```
 
 ### Umfang einer Kugel
 ```
