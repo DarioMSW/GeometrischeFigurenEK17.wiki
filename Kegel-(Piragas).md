@@ -6,7 +6,7 @@
 Hier die Formeln für den Kegel
 ```
 Umfang U=2*phi*r (siehe Albin Formel Kreis)
-
+https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/grundfl%C3%A4che.PNG
 Grundfläche  G = phi*r^2
 Seitenlinie s=sqrt(2) r^2 + h^2
 Mantlfläche M= phi *r*s
