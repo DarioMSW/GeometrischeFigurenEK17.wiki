@@ -3,7 +3,19 @@ Im Menu findest du eine Übersicht über alle geometrischen Figuren.
 * [Parallelviereck (Enis)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Drachenviereck-(Enis))
 * [Quader (Alex)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Quader-(Alex))
 * [Kreis (Albin)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Kreis-(Albin))
-
+* [Kegel (Piragas)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Kegel-(Piragas))
+* [Parallelogramm (Petar)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Parallelogramm-(Petar))
+* [Quadrat (Melwin)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Quadrat-(Melwin))
+* [Raute (Rhombus) (Claudio)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Raute-(Rhombus)-(Claudio))
+* [Rechteck (Nico)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Rechteck-(Nico))
+* [Rechtwinkliges Dreieck (Andreas)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Rechtwinkliges-Dreieck-(Andi))
+* [Trapez (Daniel)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Trapez-(Daniel))
+* In Arbeit:
+   * [Dreieck (Michel)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Dreieck-(Michel))
+   * [Kugel (Jason)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Kugel-(Jason))
+   * Zylinder (Emine)
+   * Würfel (Batuhan)
+   * Pyramide (Enis & Alex)
 
 ## Aufgabe
 Wähle oben rechts "New Page" und erstelle eine Seite für deine Figur. Folgende Eigenschaften müssen auf deiner Seite mindestens ersichtlich sein:
@@ -22,17 +34,3 @@ Wie kann hier geschrieben werden? Studiere hier die Regeln: [Markdown](https://g
 
 ### Formeln
 Formeln sollen so eingefügt werden, dass sie mit [wolframalpha](https://www.wolframalpha.com/) kompatibel sind.
-
-### Figuren
-* Rechteck (Nico) ok
-* Quadrat (Melwin) ok
-* **Würfel (Batuhan)**
-* Parallelogramm (Petar) ok
-* Raute (Rhombus) (Claudio) ok
-* Trapez (Daniel) ok
-* Rechtwinkliges Dreieck (Andreas) ok
-* **Dreieck (Michel)**
-* Kugel (Jason) ok
-* Kegel (Piragas) ok
-* **Zylinder (Emine)**
-* Pyramide (Enis & Alex)
