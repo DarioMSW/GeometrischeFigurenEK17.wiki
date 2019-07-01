@@ -2,6 +2,7 @@
 
 ![Pyramide](https://bilder.t-online.de/b/85/34/07/76/id_85340776/610/tid_da/index.jpg)
 ![Pyramide](https://www.matheretter.de/img/pyramide/pyramide.png)
+![Dario](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/WIN_20190701_07_58_27_Pro.jpg)
 
 ## Volumen
 Hier die Formel für das Volumen:
