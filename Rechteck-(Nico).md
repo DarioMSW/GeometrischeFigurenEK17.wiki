@@ -25,6 +25,7 @@ Es gibt sie zwischen 32 und 75 Zoll.
 
 1. Das Rechteck hat eine Länge von a = 10cm und b = 20cm. Berechne die Fläche A.
 2. Die Diagonale d bei einem Rechteck ist 12cm lang. Nun berechne a, wenn die länge b = 6cm lang ist.
+
 ####### Lösungen zu den Aufgaben
 ```
 A = a * b = 10cm * 20cm = 200cm^2
