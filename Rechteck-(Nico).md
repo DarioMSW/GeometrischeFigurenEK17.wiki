@@ -23,7 +23,7 @@ Es gibt sie zwischen 32 und 75 Zoll.
 ![Fernseh](https://i.ytimg.com/vi/LNeib9IzHOE/maxresdefault.jpg)
 
 Fussballfeld:
-Das kleinste mögliche Fußballfeld nach den Regeln ist 90 Meter lang und 45 Meter breit (A = 4050m^2), das größtmögliche darf bis zu 120 Meter x 90 Meter groß sein. 
+Das kleinste mögliche Fußballfeld nach den Regeln ist 90 Meter lang und 45 Meter breit (A = 4050m^2), das größtmögliche darf bis zu 120 Meter x 90 Meter (A = 10800m^2) groß sein. 
 
 ![Fussballfeld Letzigrund](https://www.stadionletzigrund.ch/bilder/stadion-letzigrund_62.jpg)
 
