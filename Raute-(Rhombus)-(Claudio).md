@@ -61,12 +61,13 @@ Die Seiten des Grundrisses Betragen 12m. Die lange Diagonale beträgt 20m.
 
 ## Lösung zu den Aufgaben
 1) 
+![Lösungsskizze von Aufgabe 1](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Raute%20Aufgabe1_L%C3%B6sungsSkizze.png)
 ~~~
 φ = 45°
-360° = φ + 2 * β => (360° - φ) / 2 = 158°
-α = 180° - β = 180° - 158° = 22°
+360° = 2 * φ + 2 * β => (360° - 2 * φ) / 2 = 135°
+α = 180° - β = 180° - 135° = 45°
 ~~~
-Die Winkel α & β betragen 22° und 158°.
+Die Winkel α & β betragen 45° und 135°.
 
 2)
 ![Lösungsskizze von Aufgabe 2](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Raute%20Aufgabe2_L%C3%B6sungsSkizze.png?raw=true)
