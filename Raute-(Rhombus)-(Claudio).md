@@ -7,9 +7,10 @@ DIe Diagonalen sind stets Senkrecht zu einander. Der Schnittpunkt bildet immer d
 Die Raute ist somit ein bessonderes Parellogramm. Sind beide Diagonalen gleich lang, so wird die Raute zu einem Quadrat.
 Die Summe aller Winkel beträgt 360°. Die Summe der benachbarten Winkel beträgt immer 180°. Dabei sind die gegenüberligenden Winkel gleich gross.
 
-![Bild einer Raute mit eingezeichneten durchmessern, seiten und höhe](https://www.cnc-lehrgang.de/typo3temp/fl_realurl_image/rhombus-dc.jpg)
+![Bild einer Raute mit eingezeichneten durchmessern, seiten und höhe](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Ratue.png)
 ## Formeln
 Formeln zum Umfang [m]:
+
 ~~~
 U = 4*l 
 U = (b*4) / sin(α)
