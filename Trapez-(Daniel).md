@@ -3,15 +3,19 @@
 
 # Formeln
 
-### Flächeninhalt = **A**
-```A = ((a+c)/2) * h```
+### Flächeninhalt = A
+```
+A = ((a+c)/2) * h
+```
 
 *(beigefarbene eingezeichnete Fläche)*
-### Umfang = **U**
-```U = a+b+c+d```
+### Umfang = U
+```
+U = a+b+c+d
+```
 
 *(Dicke schwarze Umrahmungslinie)*
-### **Höhe** = **h**
+### **Höhe** = h
 ```
 h = (2*A)/(a+c) = b * sin γ = b * sin β = d * sin δ = d * sin α
 ```
