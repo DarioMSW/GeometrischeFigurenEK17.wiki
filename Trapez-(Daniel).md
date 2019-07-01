@@ -12,7 +12,9 @@
 
 *(Dicke schwarze Umrahmungslinie)*
 ### **Höhe** = **h**
-```h = (2*A)/(a+c) = b * sin γ = b * sin β = d * sin δ = d * sin α```
+```
+h = (2*A)/(a+c) = b * sin γ = b * sin β = d * sin δ = d * sin α
+```
 
 *(Gestrichelte Linie die mit h gekennzeichnet)*
 
