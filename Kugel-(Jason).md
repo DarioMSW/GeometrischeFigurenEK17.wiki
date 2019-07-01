@@ -49,7 +49,7 @@ r = Radius
 ## Aufgaben zur Kugel
 ### Oberfläche berechnen
 #### Gegeben ist ein Radius von 3cm. Berechne die Oberfläche.
-Den Radius einsetzen
+Radius einsetzen und ausrechnen
 ```
 O = 4 * π * r^2
 O = 4 * π * (3cm)^2
@@ -63,13 +63,13 @@ r = Radius = 3cm
 
 ### Volumen berechnen
 #### Gegeben ist ein Durchmesser von 8m. Berechne das Volumen.
-Den Radius berechnen:
+Radius berechnen
 ```
 r = d/2
 r = 8m/2
 r = 4m
 ```
-Den Radius einsetzen und ausrechen
+Radius einsetzen und ausrechen
 ```
 V = 4/3 * π * r^3
 V = 4/3 * π * (4m)^3
