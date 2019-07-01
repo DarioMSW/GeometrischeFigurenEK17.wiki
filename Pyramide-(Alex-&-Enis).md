@@ -37,5 +37,6 @@ Höhe: 138.75 m
 2) Berechnen Sie die Oberfläche der Pyramide
 
 ### Lösung
-
+```
+1) V = (a^2*h)/3 = ((230.35 m)^2 * 138.75 m)/3 = 3320742 m^3 
 
