@@ -24,7 +24,9 @@ Es gibt sie zwischen 32 und 75 Zoll.
 ## Aufgaben zum Rechteck
 
 1. Das Rechteck hat eine Länge von a = 10cm und b = 20cm. Berechne die Fläche A.
+![Flächenberechnung](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Fl%C3%A4chenberechnung%20Rechteck.png)
 2. Die Diagonale d bei einem Rechteck ist 12cm lang. Nun berechne a, wenn die länge b = 6cm lang ist.
+![Längenberechnung a]()
 
 ## Lösungen zu den Aufgaben
 ```
