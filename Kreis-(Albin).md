@@ -25,7 +25,7 @@ d = r * 2
 A = r^2 *  π
 
 ```
-![Fläche](file:///C:/Users/Administrator/OneDrive%20-%20MSW-Winterthur/Bilder/kreisflache%20(2).png)
+![Fläche]https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/kreisflache%20(2).png)
 
 #Berechne Umfang
 
