@@ -12,6 +12,7 @@ u = 4a + 4b + 4c
 O = a * b
 ```
 ### Volumen
+![Volumen](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Volumen%20Quader.png)
 ```
 V = a * b * c
 ```
