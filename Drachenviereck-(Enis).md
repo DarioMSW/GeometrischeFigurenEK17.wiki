@@ -6,7 +6,7 @@
 ## Umfang
 ![Umfang](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/ghdfhgfh.PNG)
 
-U = Umfang
+U = Umfang(m)
 
 a & b = Grundseiten 
 ```
@@ -17,7 +17,7 @@ U = 2*(a+b)
 ## Fläche
 ![Fläche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Drachenviereck%20Fl%C3%A4che.png)
 
-A = Fläche
+A = Fläche(m^2)
 
 e & f= Diagonale
 ```
@@ -27,11 +27,13 @@ A = e * f / 2
 ### Diagonale f berechnen
 ![Drachenviereck](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/drachenviereck-diagonale.png)
 ```
-f1 = sqrt[(b^2 ) - ( (e/2)^2)]
+f1 = sqrt[(b^2 ) - ( (e/2)^2)] (m)
 
-f2 = sqrt[(a^2) -  ((e/2)^2)]
+f2 = sqrt[(a^2) -  ((e/2)^2)] (m)
 
-f = f1 + f2
+
+f = f1 + f2 (m)
+
 ```
 ### Diagonale e berechnen
 ```
