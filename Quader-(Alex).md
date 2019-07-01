@@ -37,6 +37,6 @@ Höhe: 50 cm
 ### Lösungen
 ```
 1) a * b * c = 90 cm * 50 cm * 50 cm = 225'000 cm^3
-2) e = (a^2 * b^2) sqrt[2] = (50^2 cm^2 * 50^2 cm^2) sqrt[2] = 70.71 cm
-   d = (c^2 * e^2) sqrt[2] = 
+2) e = (a^2 * b^2) sqrt[2] = (50^2 cm^2 + 90^2 cm^2) sqrt[2] = 102.96 cm
+   d = (c^2 * e^2) sqrt[2] = (50^2 cm^2 + 102.96^2 cm^2) sqrt[2] = 114.45 cm 
 
