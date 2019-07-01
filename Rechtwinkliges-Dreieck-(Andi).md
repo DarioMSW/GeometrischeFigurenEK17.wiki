@@ -9,40 +9,40 @@
 
 ![Umfang](https://raw.githubusercontent.com/DarioMSW/GeometrischeFigurenEK17/master/umfang.png)
 
-`U = a + b + c`
+`U/m = a + b + c`
 ### Fläche
 ![Fläche](https://raw.githubusercontent.com/DarioMSW/GeometrischeFigurenEK17/master/fl%C3%A4che.png)
 
-`A = (a * b)/2`
+`A/m^2 = (a * b)/2`
 `A = Fläche`
 ### Höhe
 
 ![hc](https://raw.githubusercontent.com/DarioMSW/GeometrischeFigurenEK17/master/hc.png)
 
-`hc = 2A/c`
+`hc/m = 2A/c`
 `hc = Höhe von c`
 
 ![hb](https://raw.githubusercontent.com/DarioMSW/GeometrischeFigurenEK17/master/hb.png)
 
-`hb = a`
+`hb/m = a`
 `hb = Höhe von b`
 
 ![ha](https://raw.githubusercontent.com/DarioMSW/GeometrischeFigurenEK17/master/ha.png)
 
-`ha = b`
+`ha/m = b`
 `ha = Höhe von a`
 ### Seiten
 ![a](https://raw.githubusercontent.com/DarioMSW/GeometrischeFigurenEK17/master/a.png)
 
-`a = sqrt[c^2 - b^2]`
+`a/m = sqrt[c^2 - b^2]`
 
 ![b](https://raw.githubusercontent.com/DarioMSW/GeometrischeFigurenEK17/master/b.png)
 
-`b = sqrt[c^2 - a^2]`
+`b/m = sqrt[c^2 - a^2]`
 
 ![c](https://raw.githubusercontent.com/DarioMSW/GeometrischeFigurenEK17/master/c.png)
 
-`c = sqrt[a^2 + b^2]`
+`c/m = sqrt[a^2 + b^2]`
 
 ## Anwendungen
 ![Geodreieck](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Set_square_Geodreieck.svg/2000px-Set_square_Geodreieck.svg.png)
