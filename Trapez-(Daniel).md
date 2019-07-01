@@ -13,7 +13,7 @@
 
 # Anwendungsbeispiele
 ### Wo kommt die Figur in der echten Welt vor?
-Beim Zirkus
+Beim Zirkus oder in Form von...
 ![Anwendungsbeispiele](https://www.backwinkel.de/out/pictures/master/product/1/12352_agilo_trapez.jpg)
 ### In welcher Grössen kommt die Figur in der echten Welt vor?
 gross
