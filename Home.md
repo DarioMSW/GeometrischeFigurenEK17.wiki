@@ -30,7 +30,7 @@ Formeln sollen so eingefügt werden, dass sie mit [wolframalpha](https://www.wol
 * Rechtwinkliges Dreieck (Andreas)
 * Dreieck (Michel)
 * Kreis (Albin) ok
-* Kugel (Jason) 
+* Kugel (Jason) ok
 * Kegel (Piragas) ok
 * Zylinder (Emine) 
 * Pyramide (Dario) ok
