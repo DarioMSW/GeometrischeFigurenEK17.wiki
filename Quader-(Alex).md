@@ -27,6 +27,7 @@ d = (c^2 * e^2) sqrt[2]
 ``` 
 ## Anwendungsbeispiele
 Truhe
+
 Breite: 90 cm  
 Tiefe: 50 cm  
 Höhe: 50 cm
