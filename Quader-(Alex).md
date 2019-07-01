@@ -1,0 +1,28 @@
+# Quader (Alex)
+![Quader](https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Cuboid_abcd.svg/1200px-Cuboid_abcd.svg.png)
+## Formeln
+### Umfang
+```
+u = 4a + 4b + 4c
+```
+### Oberfläche
+```
+A = a * b
+```
+### Volumen
+```
+V = a * b * c
+```
+### Diogonale
+```
+e = diagonale vom Rechteck (a und b)
+d = diagonale
+e = (a^2 * b^2) sqrt[2]
+d = (c^2 * e^2) sqrt[2]
+``` 
+## Anwendungsbeispiele
+Truhe
+Breite: 90 cm  
+Tiefe: 50 cm  
+Höhe: 50 cm
+![Truhe](https://www.ikea.com/PIAimages/0626829_PE693013_S5.JPG?f=s)
