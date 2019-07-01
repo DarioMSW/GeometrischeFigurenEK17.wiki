@@ -32,3 +32,15 @@ Gross und Klein
 ![Anwendung](http://www.mathematische-basteleien.de/parallelogramm36.jpg)
 ![Anwendung](http://www.mathematische-basteleien.de/parallelogramm37.jpg)
 ![Romboid](https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Romboid_not.png/800px-Romboid_not.png)
+
+
+
+## Aufgaben
+### Aufgabe 1:
+1.Berechne den Umfang eines Parallelogramms mit den angegebenen Seitenlängen.
+* a) a=8cm; b=9cm
+* b) a=6,3cm; b=3,9cm
+* c) a=2900m; b=4,6km
+* d) a=74mm; b=3,6cm
+
+### Aufgabe 2:
