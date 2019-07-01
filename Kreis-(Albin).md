@@ -6,6 +6,7 @@ r = Radius
 d = Durchmesser
 A = Fläche
 U = Umfang
+
 #Formel Radius
 
 ```
@@ -46,6 +47,17 @@ d= 11cm
 
 r = d / 2
 r= 11cm /2 = 5.5cm
+```
+
+#Berechne Umfang
+```
+Kreisdurchmesser = 28cm
+
+r = d / 2
+r = 28cm /2 = 14cm
+
+U = 2 *  π * r
+U = 2 *  π * 14cm = 87.96cm
 ```
 
 Anwendungsbeispiel
