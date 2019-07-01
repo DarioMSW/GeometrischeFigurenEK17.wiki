@@ -1,5 +1,6 @@
 ![Trapez](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Trapez_%28allgemein%29_m.svg/1280px-Trapez_%28allgemein%29_m.svg.png)
 
+
 # Formeln
 
 ### Flächeninhalt = **A** = 
@@ -13,5 +14,6 @@
 # Anwendungsbeispiele
 ### Wo kommt die Figur in der echten Welt vor?
 Beim Zirkus
+![Anwendungsbeispiele](https://www.backwinkel.de/out/pictures/master/product/1/12352_agilo_trapez.jpg)
 ### In welcher Grössen kommt die Figur in der echten Welt vor?
 gross
