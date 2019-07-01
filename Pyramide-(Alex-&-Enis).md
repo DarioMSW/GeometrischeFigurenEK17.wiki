@@ -1,4 +1,4 @@
-# Pyramide (Dario)
+# Pyramide (Alex & Enis)
 ![Pyramide](https://www.matheretter.de/img/pyramide/pyramide.png)
 ## Formeln
 ### Umfang
