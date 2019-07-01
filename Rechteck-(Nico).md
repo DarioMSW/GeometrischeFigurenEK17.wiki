@@ -1,5 +1,5 @@
 # Rechteck (Nico)
-![Rechteck](https://www.google.com/search?q=rechteck&client=ms-unknown&prmd=ivsn&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjC3PPsz4HjAhXKIVAKHRYdB3QQ_AUoAXoECA8QAQ&biw=839&bih=325&dpr=2.63#imgrc=0q_nODf7eXZ6GM)
+![Rechteck](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rectangle.svg/1200px-Rectangle.svg.png)
 ## Umfang 
 ``
 U = 2a + 2b
