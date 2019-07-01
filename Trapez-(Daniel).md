@@ -18,4 +18,4 @@ Beim Zirkus oder in Form von...
 oder
 ![Anwendungsbeispiel 2](https://www.welt.de/img/icon/mobile120228128/8142508457-ci102l-w1024/title.jpg)
 ### In welcher Grössen kommt die Figur in der echten Welt vor?
-gross
+Ist in den Bilder oben zu sehen. Grundsätzlich ist aber die Grösse aber sehr unterschiedlich.
