@@ -13,6 +13,9 @@ Parallelogramme sind spezielle Trapeze und zweidimensionale Parallelepipede. Rec
 ### Umfang
 ```
 U = 2 * a + 2 * b
+U: Länge [m]
+a: Länge [m]
+b: Länge [m]
 ```
 
 ![Umfang](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/PEP%20umfang.png)
@@ -21,6 +24,9 @@ U = 2 * a + 2 * b
 ### Fläche
 ```
 A = a * ha = b * hb
+A: Fläche [m^2]
+ha: Länge [m]
+hb: Länge [m]
 ```
 
 ![Fläche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/PEP%20fl%C3%A4che.png)
@@ -30,6 +36,8 @@ A = a * ha = b * hb
 ```
 ha = a * sin(α)
 hb = b * sin(β)
+α: Winkel [°]
+β: Winkel [°]
 ```
 
 ![Höhe](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/PEP%20h%C3%B6he.png)
@@ -40,6 +48,8 @@ f = sqrt(a^2 + b^2 - 2 * a * b * cos(α))
 f = sqrt(a^2 + b^2 + 2 * a * b * cos(β))
 e = sqrt(a^2 + b^2 - 2 * a * b * cos(β))
 e = sqrt(a^2 + b^2 + 2 * a * b * cos(α))
+e: Länge [m]
+f: Länge [m]
 ```
 ![Diagonale](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/PEP%20KONO%20DIO%20DA.png)
 
