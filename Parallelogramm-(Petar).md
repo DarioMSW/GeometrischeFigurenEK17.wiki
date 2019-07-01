@@ -38,7 +38,7 @@ f = sqrt(a^2 + b^2 + 2 * a * b * cos(β))
 e = sqrt(a^2 + b^2 - 2 * a * b * cos(β))
 e = sqrt(a^2 + b^2 + 2 * a * b * cos(α))
 ```
-
+![Diagonale](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/PEP%20KONO%20DIO%20DA.png)
 
 ## Anwendungsbeispiele
 
