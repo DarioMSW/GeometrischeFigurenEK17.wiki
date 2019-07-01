@@ -20,7 +20,7 @@ A = a * a = a2
 ~~~
 Diagonale: 
 ~~~
-d = a  * Sqrt(2)
+d = a  * Wurzel 2
 ~~~
 Höhe: 
 ~~~
@@ -47,6 +47,8 @@ Aufgabe 2:
 Ein Quadrat besitzt eine Diagonale d von 25cm. Berechne die Fläche A, angenommen die Seiten sind doppelt so lange.
 
 [Resultate auf 3-4 Signifikante Stellen.]
+
+## Lösungen
 
 Lösung Aufgabe 1:
 
