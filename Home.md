@@ -15,7 +15,7 @@ Im Menu findest du eine Übersicht über alle geometrischen Figuren.
    * [Kugel (Jason)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Kugel-(Jason))
    * Zylinder (Emine)
    * Würfel (Batuhan)
-   * [Pyramide (Enis & Alex](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Pyramide-(Alex-&-Enis))
+   * [Pyramide (Enis & Alex)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Pyramide-(Alex-&-Enis))
 
 ## Aufgabe
 Wähle oben rechts "New Page" und erstelle eine Seite für deine Figur. Folgende Eigenschaften müssen auf deiner Seite mindestens ersichtlich sein:
