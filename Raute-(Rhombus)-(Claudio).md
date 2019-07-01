@@ -69,6 +69,8 @@ Die Seiten des Grundrisses Betragen 12m. Die lange Diagonale beträgt 20m.
 Die Winkel α & β betragen 22° und 158°.
 
 2)
+![Lösungsskizze von Aufgabe 2](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Raute%20Aufgabe2_L%C3%B6sungsSkizze.png?raw=true)
+
 ~~~
 s = 12m; e = 20m
 
