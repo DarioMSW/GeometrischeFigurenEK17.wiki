@@ -19,6 +19,9 @@ Mantlfläche M= phi *r*s
 ```
 Hier die Formeln für den Kegel
 ```
+#die Oberfläche
+![die Oberfläche¨(https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/die%20oberfl%C3%A4che.PNG)
+```
 Umfang U=2*phi*r (siehe Albin Formel Kreis)
 
 
