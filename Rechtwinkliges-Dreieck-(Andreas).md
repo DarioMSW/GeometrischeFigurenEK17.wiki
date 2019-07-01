@@ -1,7 +1,5 @@
 # Rechtwinkliges Dreieck (Andreas)
 
-![](https://capelino.com/wp-content/uploads/2018/02/f2e60c34289d09cea9fd3cae30924ffb.jpg)
-![](https://ocdn.eu/pulscms-transforms/1/_5Yk9kqTURBXy84YTIzZTBjZmI3ZmRjZDYzMDA1MGQ1MzUwNzhkODNiNS5qcGVnkpUDABLNAnrNAWWTBc0DFM0BvIGhMAE)
 ![Ein Rechtwinkliges Dreieck](https://www.calculat.org/de/flacheninhalt-umfang/obr/oo-pt-1.svg)
 ## Formeln
 
@@ -61,4 +59,3 @@ Wie gross ist c wenn a = 6cm und b = 8cm ist?
 ### Lösung
 c = sqrt[a^2 + b^2] = sqrt[6cm^2 + 8cm^2] = 10cm
 
-![h](https://media3.giphy.com/media/6bdgwW6B0ooer3r8AZ/giphy.gif)
