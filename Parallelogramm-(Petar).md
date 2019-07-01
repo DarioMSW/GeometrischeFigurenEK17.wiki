@@ -2,6 +2,9 @@ Ein Parallelogramm (von altgriechisch παραλληλό-γραμμος parallel
 
 Parallelogramme sind spezielle Trapeze und zweidimensionale Parallelepipede. Rechteck, Raute (Rhombus) und Quadrat sind Spezialfälle des Parallelogramms. 
 
+### Video zu diesem Thema
+[KLICK MICH AN](https://studmswch.sharepoint.com/sites/Ek17_ET_und_MT/Freigegebene%20Dokumente/General/Geometrische%20Figuren/Videos/Paralellogramm%20(Petar).mp4)
+
 ## Bild
 ![Parallelogramm](https://www.schullv.de/resources/images/mathe/desktop/parallelogramm_A_und_U_spk.png)
 ![Parallelogramm Animation](https://upload.wikimedia.org/wikipedia/commons/2/27/Parallelogram_area_animated.gif)
