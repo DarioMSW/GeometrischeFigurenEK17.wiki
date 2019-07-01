@@ -7,7 +7,7 @@
 
 ![Umfang](https://raw.githubusercontent.com/DarioMSW/GeometrischeFigurenEK17/master/umfang.png)
 
-`Umfang = a + b + c`
+`U = a + b + c`
 ### Fläche
 ![Fläche](https://raw.githubusercontent.com/DarioMSW/GeometrischeFigurenEK17/master/fl%C3%A4che.png)
 
