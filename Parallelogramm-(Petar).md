@@ -8,7 +8,7 @@ Parallelogramme sind spezielle Trapeze und zweidimensionale Parallelepipede. Rec
 
 ## Berechnungen
 ### Umfang
-*U = 2∗a + 2∗b*
+`U = 2∗a + 2∗b*`
 
 ### Fläche
 *A = a∗ ha = b∗ hb*
