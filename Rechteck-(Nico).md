@@ -6,7 +6,7 @@
 U = 2a + 2b
 ```
 ### Fläche 
-![Fläche Rechteck](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Fl%C3%A4che.pdf)
+![Fläche Rechteck](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Fl%C3%A4che%20Rechteck.png)
 ```
 A = a * b
 ```
