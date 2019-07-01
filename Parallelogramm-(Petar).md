@@ -1,7 +1,5 @@
 Ein Parallelogramm (von altgriechisch παραλληλό-γραμμος paralleló-grammos „von zwei Parallelenpaaren begrenzt“) oder Rhomboid (rautenähnlich) ist ein konvexes ebenes Viereck, bei dem gegenüberliegende Seiten parallel sind.
 
-![asd](https://wikimedia.org/api/rest_v1/media/math/render/svg/5d7f213eb0da34b0722b7f1dd0e6618fe3032912)
-
 Parallelogramme sind spezielle Trapeze und zweidimensionale Parallelepipede. Rechteck, Raute (Rhombus) und Quadrat sind Spezialfälle des Parallelogramms. 
 
 ## Bild
