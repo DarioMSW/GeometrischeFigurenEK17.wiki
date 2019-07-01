@@ -4,8 +4,7 @@
 
 ##   Quadrat Bild
 
-![Quadrat](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/berechnung_der_diagonalen_im_quadrat2.jpg)!
-[Quadrat](https://www.frustfrei-lernen.de/images/mathematik/quadrat.jpg)
+![Quadrat](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/berechnung_der_diagonalen_im_quadrat2.jpg)
 ## Formel 
 
 Umfang: 
