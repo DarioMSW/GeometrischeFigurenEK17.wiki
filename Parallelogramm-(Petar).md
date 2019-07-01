@@ -9,13 +9,16 @@ Parallelogramme sind spezielle Trapeze und zweidimensionale Parallelepipede. Rec
 ## Berechnungen
 ### Umfang
 `U = 2 * a + 2 * b`
+![Umfang](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/PEP%20umfang.png)
 
 ### Fläche
 `A = a * ha = b * hb`
+![Fläche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/PEP%20fl%C3%A4che.png)
 
 ### Diagonale / Höhe
 `ha = a * sin(α)`
 `hb = b * sin(β)`
+![Höhe](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/PEP%20h%C3%B6he.png)
 
 ## Anwendungsbeispiele
 
