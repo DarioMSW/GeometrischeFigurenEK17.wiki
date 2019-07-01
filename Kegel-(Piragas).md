@@ -7,23 +7,23 @@
 ```
  Grundfläche  G = phi*r^2
 ```
-### die Seitenlinie
+## die Seitenlinie
 ![die Seitenlinie](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/seitenlinie.jpg)
 ```
 Seitenlinie s=sqrt(2) r^2 + h^2
 ```
-#### die Mantelfäche
+## die Mantelfäche
 ![die Mantelfäche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/die%20mantelfl%C3%A4che.PNG)
 ```
 Mantlfläche M= phi *r*s
 ```
 
-##### die Oberfläche
+## die Oberfläche
 ![die Oberfläche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/die%20oberfl%C3%A4che.PNG)
 ```
 Oberfläche O= G+M=phi*r^2 +phi*r*s
 ```
-###### Die Volumen
+## Die Volumen
 ![die Volumen]
 ```
 Volumen V= 1/3 * g*h=1/3*phi*r^2*h
