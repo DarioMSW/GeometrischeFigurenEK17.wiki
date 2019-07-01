@@ -10,13 +10,14 @@ Die Summe aller Winkel beträgt 360°. Die Summe der benachbarten Winkel beträg
 ![Bild einer Raute mit eingezeichneten durchmessern, seiten und höhe](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Ratue.png)
 ## Formeln
 Formeln zum Umfang [m]:
-
+![Raute mit angeleuchtendem Umfang](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Ratue_Umfang.png)
 ~~~
 U = 4*l 
 U = (b*4) / sin(α)
 U = (b*4) / sin(β)
 ~~~
 Formeln zur Fläche [m^2]:
+![Raute mit angeleuchtende Fläche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Ratue_fl%C3%A4che.png)
 ~~~
 A = (e * f)/2
 A = l * b
@@ -24,6 +25,7 @@ A = l^2 * sin(α)
 A = l^2 sin(β)
 ~~~
 Formeln zu den Diagonalen [m]:
+![Raute mit angeleuchtende Diagonalen](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Ratue_Diagonale.png?raw=true)
 ~~~
 e = 2*l*cos(α/2) = 2*l*sin(β/2)
 e = 2 * (l^2 - (f^2)/2)^1/2
@@ -31,12 +33,14 @@ f = 2*l*sin(α/2) = 2*l*cos(β/2)
 f = 2 * (l^2 - (e^2)/2)^1/2
 ~~~
 Formeln zur Höhe [m]:
+![Raute mit angeleuchtender Höhe](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Ratue_H%C3%B6he.png)
 ~~~
 b = A / l
 b = sin(α) * a
 b = sin(β) * a
 ~~~
 Formeln zur (Seiten)Länge [m]:
+![Raute mit angeleuchtenden Länge](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Ratue_l%C3%A4nge.png)
 ~~~
 l = A/b 
 l = ((e+f/2)^2)^1/2
