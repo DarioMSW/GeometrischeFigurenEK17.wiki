@@ -1,5 +1,7 @@
 # Rechtwinkliges Dreieck (Andreas)
 
+[Hier geht es zum Video](https://studmswch-my.sharepoint.com/:v:/g/personal/andreas_bachofner_stud_msw_ch/ESYC7M_QwHRKhWMNCXnX_5YBDz5huGnhGw2jQdjlsUKLEA?e=phy61v)
+
 ![Ein Rechtwinkliges Dreieck](https://www.calculat.org/de/flacheninhalt-umfang/obr/oo-pt-1.svg)
 ## Formeln
 
