@@ -48,3 +48,6 @@ Ein Quadrat besitzt eine Diagonale d von 25cm. Berechne die Fläche A angenommen
 
 Lösung Aufgabe 1:
 
+~~~
+a = A / Wurzel 2
+~~~
