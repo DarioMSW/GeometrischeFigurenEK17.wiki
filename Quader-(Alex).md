@@ -25,4 +25,5 @@ Truhe
 Breite: 90 cm  
 Tiefe: 50 cm  
 Höhe: 50 cm
+
 ![Truhe](https://www.ikea.com/PIAimages/0626829_PE693013_S5.JPG?f=s)
