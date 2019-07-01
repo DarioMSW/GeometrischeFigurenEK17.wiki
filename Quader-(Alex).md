@@ -17,6 +17,7 @@ O = a * b
 V = a * b * c
 ```
 ### Diogonale
+![diagonale](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/diagonale%20Quader.png)
 ```
 e = diagonale vom Rechteck (a und b)
 d = diagonale
