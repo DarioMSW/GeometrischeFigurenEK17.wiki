@@ -44,4 +44,10 @@ Eine Normale Markierungskegelgrösse beträgt 50cm.
 Benutze zur Hilfe die Formeln 
 Berechne die Grundfläche.
 Der Radius beträgt 4cm.
+Geben sie die Lösung in 3 signifikanten stellen.
+```
+## Lösung zur Aufgabe Grundfläche
+```
+Formel:Grundfläche  G = phi*r^2
+Lösung: 50.3cm^2 
 ```
