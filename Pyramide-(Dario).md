@@ -28,5 +28,9 @@ Höhe: 138.75 m
 
 ## Beispielaufgaben
 ### Aufgaben
+Masse Cheops Pyramide:
+
+Basismass: 230.35 m
+Höhe: 138.75 m
 
 
