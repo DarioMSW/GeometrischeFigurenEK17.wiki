@@ -6,6 +6,7 @@
 U = 2a + 2b
 ```
 ### Fläche 
+![Fläche Rechteck]()
 ```
 A = a * b
 ```
