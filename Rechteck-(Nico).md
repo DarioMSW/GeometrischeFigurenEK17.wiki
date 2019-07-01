@@ -26,3 +26,4 @@ Es gibt sie zwischen 32 und 75 Zoll.
 ```
 A = a * b = 10cm * 20cm = 200cm^2
 a = sqrt(d^2 - b^2) = sqrt((12cm)^2 - (6cm)^2)
+```
