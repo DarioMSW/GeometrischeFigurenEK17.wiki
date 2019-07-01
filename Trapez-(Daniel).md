@@ -20,7 +20,7 @@ U = a+b+c+d
 h = (2*A)/(a+c) = b * sin γ = b * sin β = d * sin δ = d * sin α
 ```
 
-*(Gestrichelte Linie die mit h gekennzeichnet)*
+*(Gestrichelte Linie die mit "h" gekennzeichnet)*
 
 
 # Anwendungsbeispiele
