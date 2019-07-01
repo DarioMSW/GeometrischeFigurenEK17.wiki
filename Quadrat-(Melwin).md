@@ -9,11 +9,22 @@
 ![Quadrat](https://www.mathematik-wissen.de/berechnung_der_diagonalen_im_quadrat2.jpg)
 
 ## Formel 
+
+Umfang: 
+~~~ 
+U = a + a + a + a = 4a
 ~~~
-Umfang:  U = a + a + a + a = 4a
-Oberfläche:  A = a * a = a2
-Diagonale: d = a  * Wurzel 2
-Höhe: h = a 
+Oberfläche:  
+~~~
+A = a * a = a2
+~~~
+Diagonale: 
+~~~
+d = a  * Wurzel 2
+~~~
+Höhe: 
+~~~
+h = a 
 ~~~
 
 ## Anwendungsbeispiele
@@ -34,4 +45,6 @@ Ein Quadrat mit einer Fläche A von 75cm^2. Wie gross sind die Seiten a ?
 
 Aufgabe 2:
 Ein Quadrat besitzt eine Diagonale d von 25cm. Berechne die Fläche A angenommen die Seiten sind doppelt so lange.
+
+Lösung Aufgabe 1:
 
