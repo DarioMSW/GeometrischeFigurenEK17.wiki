@@ -2,6 +2,7 @@
 ![Quader](https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Cuboid_abcd.svg/1200px-Cuboid_abcd.svg.png)
 ## Formeln
 ### Umfang
+![Umfang](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/umfang%20Quader.png)
 ```
 u = 4a + 4b + 4c
 ```
