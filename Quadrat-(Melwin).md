@@ -14,7 +14,7 @@ U = a + a + a + a = 4a
 ~~~
 Oberfläche:  
 ~~~
-A = a * a = a2
+A = a * a = a^2
 ~~~
 Diagonale: 
 ~~~
@@ -42,7 +42,7 @@ Aufgabe 1:
 Ein Quadrat mit einer Fläche A von 75cm^2. Wie gross sind die Seiten a ?
 
 Aufgabe 2:
-Ein Quadrat besitzt eine Diagonale d von 25cm. Berechne die Fläche A, angenommen die Seiten sind doppelt so lange.
+Ein Quadrat besitzt eine Diagonale d von 25cm. Wie gross ist die Fläche A, angenommen die Seiten sind doppelt so lange?
 
 [Resultate auf 3-4 Signifikante Stellen.]
 
@@ -50,9 +50,15 @@ Ein Quadrat besitzt eine Diagonale d von 25cm. Berechne die Fläche A, angenomme
 
 Lösung Aufgabe 1:
 
+Geg.: A = 75cm^2
+Ges.: a
+
 a = &#8730;A = &#8730;75cm^2 = **8.66cm**
 
 Lösung Aufgabe 2:
+
+Geg.: d = 25cm
+Ges.: A
 
 a = d / &#8730;2 = 25cm / &#8730;2 = 17.68cm
 
