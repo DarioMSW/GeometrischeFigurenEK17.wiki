@@ -19,10 +19,9 @@ Volumen[m^3]
 V = (a^2*h)/3
 ```
 ## Anwendungsbeispiele
-Masse Cheops Pyramide:
+Cheops Pyramide
 
 Basismass: 230.35 m
-
 Höhe: 138.75 m
 
 ![Pyramide](https://bilder.t-online.de/b/85/34/07/76/id_85340776/610/tid_da/index.jpg)
