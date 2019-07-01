@@ -25,8 +25,8 @@ V = a * b * c
 ```
 e = diagonale vom Rechteck[m] (a und b)
 d = diagonale[m]
-e = (a^2 * b^2) sqrt[2]
-d = (c^2 * e^2) sqrt[2]
+e =  sqrt[(a^2 + b^2)]
+d = sqrt[(c^2 + e^2)]
 ``` 
 ## Anwendungsbeispiele
 Truhe
