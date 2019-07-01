@@ -11,6 +11,7 @@ Wähle oben rechts "New Page" und erstelle eine Seite für deine Figur. Folgende
 * Berechnung Fläche (oder Oberfläche bei Körpern)
 * Berechnung Volumen (bei Körpern)
 * Berechnung der Diagonalen und/oder Höhe (Wo möglich)
+* 2 Aufgaben und Lösungen dazu
 * Anwendungsbeispiele
   * Wo kommt die Figur in der echten Welt vor?
   * In welchen Grössen kommt die Figur in der echten Welt vor?
