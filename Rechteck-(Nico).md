@@ -11,7 +11,7 @@ U = 2a + 2b
 A = a * b
 ```
 #### Diagonale
-![Diagonale Rechteck](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Diagonale.pdf)
+![Diagonale Rechteck](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Diagonale%20Rechteck.png)
 ```
 d = sqrt((a^2) + (b^2))
 ```
