@@ -20,7 +20,7 @@ A = a * a = a2
 ~~~
 Diagonale: 
 ~~~
-d = a  * Wurzel 2
+d = a  * Sqrt(2)
 ~~~
 Höhe: 
 ~~~
@@ -44,13 +44,13 @@ Aufgabe 1:
 Ein Quadrat mit einer Fläche A von 75cm^2. Wie gross sind die Seiten a ?
 
 Aufgabe 2:
-Ein Quadrat besitzt eine Diagonale d von 25cm. Berechne die Fläche A angenommen die Seiten sind doppelt so lange.
+Ein Quadrat besitzt eine Diagonale d von 25cm. Berechne die Fläche A, angenommen die Seiten sind doppelt so lange.
 
 [Resultate auf 3-4 Signifikante Stellen.]
 
 Lösung Aufgabe 1:
 
-a = A / &#8730;2 = 75cm^2 / &#8730;2 = 8.66cm
+a = A / &#8730;2 = 75cm^2 / &#8730;2 = **8.66cm**
 
 Lösung Aufgabe 2:
 
@@ -58,5 +58,5 @@ a = d / &#8730;2 = 25cm / &#8730;2 = 17.68cm
 
 a = a * 2 = 17.68cm * 2 = 35.36cm.
 
-A = a * a = 35.36cm * 35.36cm = 1250cm^2
+A = a * a = 35.36cm * 35.36cm = **1250cm^2**
 
