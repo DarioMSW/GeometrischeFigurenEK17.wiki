@@ -60,3 +60,5 @@ Wie gross ist c wenn a = 6cm und b = 8cm ist?
 
 ### Lösung
 c = sqrt[a^2 + b^2] = sqrt[6cm^2 + 8cm^2] = 10cm
+
+![h](https://media3.giphy.com/media/6bdgwW6B0ooer3r8AZ/giphy.gif)
