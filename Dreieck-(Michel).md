@@ -4,24 +4,28 @@ Rechtwinklige Dreiecke findest du [hier](https://github.com/DarioMSW/Geometrisch
 ## Allgemeines Dreieck
 ![Dreieck](https://www.schullv.de/resources/images/mathe/mobile/dreieck_allgemein_1.png)
 ### Formeln
-`U = a + b + c`
+```
+U = a + b + c`
 U: Umfang
 a, b, c: Seiten
+```
  
-`A = (x * hx)/2`
+```
+A = (x * hx)/2
 A: Fläche
 x: Seite a, b oder c
 hx : Höhe von ausgewählter Seite x
+```
 
-
-`hc = sqrt[b^2-c1^2]`
-`hc = sqrt[a^2-c2^2]`
-`a = sqrt[hc^2 + c2^2]`
-`b = sqrt[hc^2 + c1^2]`
+```
+hc = sqrt[b^2-c1^2]
+hc = sqrt[a^2-c2^2]
+a = sqrt[hc^2 + c2^2]
+b = sqrt[hc^2 + c1^2]
 hc : Höhe von Seite c
 b, a: Seite
 c1, c2: Teilseiten von c
-
+```
 ### Anwendungen
 Steigungsangabe für Strassen oder Pisten
 ![anwendung](https://upload.wikimedia.org/wikipedia/commons/3/3c/Zeichen_110-58_-_Steigung%2C_StVO_1992.svg)
