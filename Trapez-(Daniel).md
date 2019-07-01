@@ -4,11 +4,11 @@
 # Formeln
 
 ### Flächeninhalt = **A** = 
-((a+c)/2) * h
+```((a+c)/2) * h```
 ### Umfang = **U** =
- a+b+c+d
+```a+b+c+d```
 ### **Höhe** = **h** = 	
-(2*A)/(a+c) **=** b * sin γ **=** b * sin β **=** d * sin δ **=** d * sin α
+```(2*A)/(a+c) **=** b * sin γ **=** b * sin β **=** d * sin δ **=** d * sin α```
 
 
 # Anwendungsbeispiele
