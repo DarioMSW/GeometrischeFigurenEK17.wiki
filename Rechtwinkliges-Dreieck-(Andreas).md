@@ -1,7 +1,7 @@
 # Rechtwinkliges Dreieck (Andreas)
 
-
-
+![](https://capelino.com/wp-content/uploads/2018/02/f2e60c34289d09cea9fd3cae30924ffb.jpg)
+![](https://ocdn.eu/pulscms-transforms/1/_5Yk9kqTURBXy84YTIzZTBjZmI3ZmRjZDYzMDA1MGQ1MzUwNzhkODNiNS5qcGVnkpUDABLNAnrNAWWTBc0DFM0BvIGhMAE)
 ![Ein Rechtwinkliges Dreieck](https://www.calculat.org/de/flacheninhalt-umfang/obr/oo-pt-1.svg)
 ## Formeln
 
