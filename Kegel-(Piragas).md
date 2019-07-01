@@ -2,13 +2,25 @@
 # Kegel(piri)
 
 ![Bildergebnis fÃ¼r kegel geometrie](https://www.nienhuis.com/de/cmsdata/artikelen/fotos/4/0/400_018812/400_018812_main_or_1.jpg.img?w=800&h=800)
+# die Grundfläche
+![die grundfläche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/grundfl%C3%A4che.PNG)
+```
+ Grundfläche  G = phi*r^2
+```
+# die Seitenlinie
+![die Seitenlinie](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/seitenlinie.jpg)
+```
+Seitenlinie s=sqrt(2) r^2 + h^2
+```
+# die Mantelfäche
 
 Hier die Formeln für den Kegel
 ```
 Umfang U=2*phi*r (siehe Albin Formel Kreis)
-https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/grundfl%C3%A4che.PNG
-Grundfläche  G = phi*r^2
-Seitenlinie s=sqrt(2) r^2 + h^2
+
+
+
+
 Mantlfläche M= phi *r*s
 Oberfläche O= G+M=phi*r^2 +phi*r*s
 Volumen V= 1/3 * g*h=1/3*phi*r^2*h
