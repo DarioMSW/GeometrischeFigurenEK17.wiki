@@ -24,20 +24,18 @@ Mantlfläche M= phi *r*s
 Oberfläche O= G+M=phi*r^2 +phi*r*s
 ```
 ## Die Volumen
-![die Volumen]
+![die Volumen](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/volumen.PNG)
 ```
 Volumen V= 1/3 * g*h=1/3*phi*r^2*h
 ```
 
-
+## der Umfang
 ```
 Umfang U=2*phi*r (siehe Albin Formel Kreis)
-
-
-
-
-
-
-
-
+```
+## Aufgabe Grundfläche
+```
+Benutze zur Hilfe die Formeln 
+Berechne die Grundfläche.
+Der Radius beträgt 4cm.
 ```
