@@ -5,7 +5,6 @@
 ## Formeln
 ![](https://www.kapiert.de/media/image/76F559F1/7903A403/F4EF99F2/E140E316.png)
 ### Kugeldurchmesser
-#### Formel:
 ```
 d = 2 * r
 ```
@@ -14,7 +13,6 @@ r = Radius
 ```
 
 ### Umfang (Grosskreis)
-#### Formel:
 ``` 
 U = 2 * π * r
 ```
@@ -25,7 +23,6 @@ r = Radius
 ```
 
 ### Oberfläche
-#### Formel:
 ```
 O = 4 * π * r^2
 ```
@@ -36,7 +33,6 @@ r = Radius
 ```
 
 ### Volumen
-#### Formel:
 ```
 V = 4/3 * π * r^3
 ```
