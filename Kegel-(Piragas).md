@@ -13,7 +13,10 @@
 Seitenlinie s=sqrt(2) r^2 + h^2
 ```
 # die Mantelfäche
-
+![die Mantelfäche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/die%20mantelfl%C3%A4che.PNG)
+```
+Mantlfläche M= phi *r*s
+```
 Hier die Formeln für den Kegel
 ```
 Umfang U=2*phi*r (siehe Albin Formel Kreis)
@@ -21,7 +24,7 @@ Umfang U=2*phi*r (siehe Albin Formel Kreis)
 
 
 
-Mantlfläche M= phi *r*s
+
 Oberfläche O= G+M=phi*r^2 +phi*r*s
 Volumen V= 1/3 * g*h=1/3*phi*r^2*h
 
