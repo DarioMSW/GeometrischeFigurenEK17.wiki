@@ -7,7 +7,7 @@ u = 4a + 4b + 4c
 ```
 ### Oberfläche
 ```
-A = a * b
+O = a * b
 ```
 ### Volumen
 ```
