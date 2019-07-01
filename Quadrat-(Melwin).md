@@ -50,7 +50,7 @@ Ein Quadrat besitzt eine Diagonale d von 25cm. Berechne die Fläche A, angenomme
 
 Lösung Aufgabe 1:
 
-a = A / &#8730;2 = 75cm^2 / &#8730;2 = **8.66cm**
+a = &#8730;A = &#8730;75cm^2 = **8.66cm**
 
 Lösung Aufgabe 2:
 
