@@ -33,10 +33,10 @@ hb = b * sin(β)
 
 ### Diagonale
 ```
-f = sqrt(a^2 + b^2 - 2 * b * cos(α)
-f = sqrt(a^2 + b^2 + 2 * b * cos(β)
-e = sqrt(a^2 + b^2 - 2 * b * cos(β)
-e = sqrt(a^2 + b^2 + 2 * b * cos(α)
+f = sqrt(a^2 + b^2 - 2 * a * b * cos(α))
+f = sqrt(a^2 + b^2 + 2 * a * b * cos(β))
+e = sqrt(a^2 + b^2 - 2 * a * b * cos(β))
+e = sqrt(a^2 + b^2 + 2 * a * b * cos(α))
 ```
 
 
