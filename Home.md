@@ -22,15 +22,15 @@ Formeln sollen so eingefügt werden, dass sie mit [wolframalpha](https://www.wol
 * Rechteck (Nico) ok
 * Quader (Alex) ok
 * Quadrat (Melwin) ok
-* Würfel (Batuhan) 
+* **Würfel (Batuhan)**
 * Parallelogramm (Petar) ok
 * Raute (Rhombus) (Claudio) ok
 * Trapez (Daniel) ok
 * Parallelviereck (Enis) ok
 * Rechtwinkliges Dreieck (Andreas)
-* Dreieck (Michel)
+* **Dreieck (Michel)**
 * Kreis (Albin) ok
 * Kugel (Jason) ok
 * Kegel (Piragas) ok
-* Zylinder (Emine) 
+* **Zylinder (Emine)**
 * Pyramide (Dario) ok
