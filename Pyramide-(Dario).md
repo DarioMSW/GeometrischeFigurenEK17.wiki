@@ -9,7 +9,8 @@ u = 4a
 ### Oberfläche
 ```
 Oberfläche[m^2]
-O = a^2 + 2*(a * 
+O = a^2 + 2*(a * ha)
+```
 
 ![Pyramide](https://bilder.t-online.de/b/85/34/07/76/id_85340776/610/tid_da/index.jpg)
 ## Volumen
