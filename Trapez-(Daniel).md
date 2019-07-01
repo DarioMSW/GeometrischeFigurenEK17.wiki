@@ -23,7 +23,7 @@ Ist in den Bilder oben zu sehen. Grundsätzlich ist aber die Grösse aber sehr u
 # Aufgabe
 
 Der Umfang eines Trapez beträgt 35cm. 3 Seitenlängen sind bekannt. Der Flächeninhalt beträgt genau 67.54cm im Quadrat. 
-***Resultate auf 3 Dezimale Stellen.***
+***Resultate auf 3 Dezimale Stellen runden.***
 a = 12cm
 b = 10cm
 d = 8cm
