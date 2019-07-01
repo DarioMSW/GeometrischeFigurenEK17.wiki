@@ -32,7 +32,7 @@ oder
 ### In welcher Grössen kommt die Figur in der echten Welt vor?
 Ist in den Bilder oben zu sehen. Grundsätzlich ist aber die Grösse aber sehr unterschiedlich.
 
-# Aufgabe
+# Aufgaben
 
 Der Umfang eines Trapez beträgt 35cm. 3 Seitenlängen sind bekannt. Der Flächeninhalt beträgt genau 67.54cm im Quadrat. 
 ***Resultate auf 3 Dezimale Stellen runden.***
@@ -44,7 +44,8 @@ A = 67.54cm
 * Wie gross ist h?
 * Wie gross ist der Winkel-α?
 
-# Lösungen
+
+## Lösungen
 
 * h = 7.95cm
 * α = 83.3°
