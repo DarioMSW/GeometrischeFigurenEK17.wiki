@@ -14,3 +14,4 @@
 ### Wo kommt die Figur in der echten Welt vor?
 Beim Zirkus
 ### In welcher Grössen kommt die Figur in der echten Welt vor?
+gross
