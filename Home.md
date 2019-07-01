@@ -2,6 +2,7 @@
 Im Menu findest du eine Übersicht über alle geometrischen Figuren.
 * [Parallelviereck (Enis)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Drachenviereck-(Enis))
 * [Quader (Alex)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Quader-(Alex))
+* [Kreis (Albin)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Kreis-(Albin))
 
 
 ## Aufgabe
@@ -31,7 +32,6 @@ Formeln sollen so eingefügt werden, dass sie mit [wolframalpha](https://www.wol
 * Trapez (Daniel) ok
 * Rechtwinkliges Dreieck (Andreas) ok
 * **Dreieck (Michel)**
-* Kreis (Albin) ok
 * Kugel (Jason) ok
 * Kegel (Piragas) ok
 * **Zylinder (Emine)**
