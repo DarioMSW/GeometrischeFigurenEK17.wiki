@@ -9,7 +9,8 @@ u = 4a + 4b + 4c
 ### Oberfläche
 ![Oberfläche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Oberfläche%20Quader%201.png)
 ```
-O = a * b
+A = a * b
+O = 2 * (a * b + b * c + a * c) 
 ```
 ### Volumen
 ![Volumen](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Volumen%20Quader.png)
