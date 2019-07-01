@@ -1,6 +1,8 @@
 # Geometrische Figuren
 Im Menu findest du eine Übersicht über alle geometrischen Figuren.
 * [Parallelviereck (Enis)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Drachenviereck-(Enis))
+* [Quader (Alex)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Quader-(Alex))
+
 
 ## Aufgabe
 Wähle oben rechts "New Page" und erstelle eine Seite für deine Figur. Folgende Eigenschaften müssen auf deiner Seite mindestens ersichtlich sein:
@@ -21,7 +23,6 @@ Formeln sollen so eingefügt werden, dass sie mit [wolframalpha](https://www.wol
 
 ### Figuren
 * Rechteck (Nico) ok
-* Quader (Alex) ok
 * Quadrat (Melwin) ok
 * **Würfel (Batuhan)**
 * Parallelogramm (Petar) ok
