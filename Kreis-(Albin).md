@@ -2,7 +2,10 @@
 
 
 ![Kreis](http://supremum.de/wp-content/uploads/2016/02/Kreis-281x300.png)
-
+r = Radius
+d = Durchmesser
+A = Fläche
+U = Umfang
 #Formel Radius
 
 ```
@@ -35,10 +38,7 @@ U = 2 *  π * r
 ```
 ![umfang](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/umfang%20(2).png)
 
-r = Radius
-d = Durchmesser
-A = Fläche
-U = Umfang
+
 
 #Berechne Radius
 ```
