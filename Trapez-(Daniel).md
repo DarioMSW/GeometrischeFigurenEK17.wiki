@@ -8,7 +8,7 @@
 ### Umfang = **U** =
 ```a+b+c+d```
 ### **Höhe** = **h** = 	
-```(2*A)/(a+c) **=** b * sin γ **=** b * sin β **=** d * sin δ **=** d * sin α```
+```(2*A)/(a+c) = b * sin γ = b * sin β = d * sin δ = d * sin α```
 
 
 # Anwendungsbeispiele
