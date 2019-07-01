@@ -19,18 +19,18 @@ Wie kann hier geschrieben werden? Studiere hier die Regeln: [Markdown](https://g
 Formeln sollen so eingefügt werden, dass sie mit [wolframalpha](https://www.wolframalpha.com/) kompatibel sind.
 
 ### Figuren
-* Rechteck (Nico)
-* Quader (Alex)
-* Quadrat (Melwin)
-* Würfel (Batuhan)
-* Parallelogramm (Petar)
-* Raute (Rhombus) (Claudio)
-* Trapez (Daniel)
-* Parallelviereck (Enis)
+* Rechteck (Nico) ok
+* Quader (Alex) ok
+* Quadrat (Melwin) ok
+* Würfel (Batuhan) 
+* Parallelogramm (Petar) ok
+* Raute (Rhombus) (Claudio) ok
+* Trapez (Daniel) ok
+* Parallelviereck (Enis) ok
 * Rechtwinkliges Dreieck (Andreas)
 * Dreieck (Michel)
-* Kreis (Albin)
-* Kugel (Jason)
-* Kegel (Piragas)
-* Zylinder (Emine)
-* Pyramide (Dario)
+* Kreis (Albin) ok
+* Kugel (Jason) 
+* Kegel (Piragas) ok
+* Zylinder (Emine) 
+* Pyramide (Dario) ok
