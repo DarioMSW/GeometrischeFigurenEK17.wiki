@@ -37,5 +37,5 @@ Das kleinste mögliche Fußballfeld nach den Regeln ist 90 Meter lang und 45 Met
 ## Lösungen zu den Aufgaben
 ```
 A = a * b = 10cm * 20cm = 200cm^2
-a = sqrt(d^2 - b^2) = sqrt((12cm)^2 - (6cm)^2)
+a = sqrt(d^2 - b^2) = sqrt((12cm)^2 - (6cm)^2) = 10.4cm
 ```
