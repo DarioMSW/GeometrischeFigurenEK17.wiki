@@ -7,7 +7,7 @@
 u = 4a + 4b + 4c
 ```
 ### Oberfläche
-![Oberfläche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Oberfläche%20Quader.png)
+![Oberfläche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Oberfläche%20Quader%201.png)
 ```
 O = a * b
 ```
