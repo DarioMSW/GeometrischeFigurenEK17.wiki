@@ -36,8 +36,7 @@ Höhe: 50 cm
 ## Beispielaufgaben
 
 ### Aufgaben
-Masse Truhe
-Truhe
+Masse Truhe:
 Breite: 90 cm  
 Tiefe: 50 cm  
 Höhe: 50 cm
