@@ -9,6 +9,7 @@
 d = 2 * r
 ```
 ```
+d = Durchmesser
 r = Radius
 ```
 
