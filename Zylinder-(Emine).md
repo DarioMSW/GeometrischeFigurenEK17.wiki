@@ -44,12 +44,15 @@ Der Radius des Zylinders sei 3cm, die Höhe 4cm. Wie groß ist dann das Volumen?
 * V = π · (3cm)2  · 4cm
 * V = 113,097cm3
 
-## Zylinder Formel: Höhe berechnen wenn Volumen und Radius bekannt sind
+## Zylinder Formel: Höhe berechnen 
 
 ```
 h = V / (r^2 * π)
+h = M / (r * π * 2) 
+h = M / u
+h = 2 * {V / (u * r)
+h = V / G
 ```
-Höhe = Volumen : [( Radius hoch 2 ) mal Pi ]
 
 **LEGENDE:**
 ```
@@ -61,3 +64,8 @@ u: Umfang
 G: Grundfläche
 M: Mantelfläche
 ```
+
+**Anwendungsbeispiele**
+![Eine Cola-Dose](http://www.gbz-net.de/media/image/thumbnail/00001990_720x600.jpg)
+
+
