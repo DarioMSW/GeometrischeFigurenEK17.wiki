@@ -46,5 +46,10 @@ Der Radius des Zylinders sei 3cm, die Höhe 4cm. Wie groß ist dann das Volumen?
 ```
 V: Volumen
 r: Radius
-...
+h: Höhe
+A: Zylinderoberfläche
+u: Umfang
+G: Grundfläche
+M: Mantelfläche
+
 ```
