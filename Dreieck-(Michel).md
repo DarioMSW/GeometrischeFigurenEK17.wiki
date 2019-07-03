@@ -60,6 +60,8 @@ Berechne den Umfang
 
 ![Umfang](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Capture.PNG?raw=true)
 
+![Dreieck](https://www.schullv.de/resources/images/mathe/mobile/dreieck_allgemein_1.png)
+
 ### Lösung zu Aufgabe 2
 `U = a + b + c`
 
