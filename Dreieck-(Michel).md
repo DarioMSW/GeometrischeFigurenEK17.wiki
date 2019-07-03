@@ -51,8 +51,11 @@ Lösung : c = 8 cm
 Ein allgemeines Dreieck hat:
 
  -c1 = 4 cm
+
  -c2 = 3 cm
+
  -hc = 5 cm
+
 Berechne den Umfang
 
 ![Umfang](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/Capture.PNG?raw=true)
