@@ -38,10 +38,15 @@ Berechne die Seite c.
 ![Seite c](http://elsenaju.info/Rechnen/Allgemeines-Dreieck-1.PNG)
 
 ### Lösung zu Aufgabe 1
+
 `A = (c * hc)/2`
+
 `2 * A = c * hc`
+
 `(2 * A)/hc = c`
+
 `c = (2 * 20 cm^2)/5 cm`
+
 `c = 8 cm`
 
 Lösung : c = 8 cm
@@ -63,22 +68,32 @@ Berechne den Umfang
 ![Dreieck](https://www.schullv.de/resources/images/mathe/mobile/dreieck_allgemein_1.png)
 
 ### Lösung zu Aufgabe 2
+
 `U = a + b + c`
 
 `c = c1 + c2`
+
 `c = 4 cm + 3 cm`
+
 `c = 7 cm`
+
 
 `a = sqrt[hc^2 + c2^2]`
 `a = sqrt[5^2 cm + 3^2 cm]`
 `a = 5.83 cm`
 
+
 `b = sqrt[hc^2 + c1^2]`
+
 `b = sqrt[5^2 cm + 4^2 cm]`
+
 `b = 6.40 cm`
 
+
 `U = a + b + c`
+
 `U = 5.83 cm + 6.40 cm + 7 cm`
+
 `U = 19.2 cm`
 
 Lösung : U = 19.2 cm
