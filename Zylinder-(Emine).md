@@ -42,6 +42,7 @@ Der Radius des Zylinders sei 3cm, die Höhe 4cm. Wie groß ist dann das Volumen?
 
 * V = π · (3cm)2  · 4cm
 * V = 113,097cm3
+
 **LEGENDE:**
 ```
 V: Volumen
