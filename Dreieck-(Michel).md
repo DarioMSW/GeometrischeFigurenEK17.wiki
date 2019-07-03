@@ -6,7 +6,7 @@ Rechtwinklige Dreiecke findest du [hier](https://github.com/DarioMSW/Geometrisch
 ![Dreieck](https://www.schullv.de/resources/images/mathe/mobile/dreieck_allgemein_1.png)
 ### Formeln
 ```
-U = a + b + c`
+U = a + b + c
 U: Umfang
 a, b, c: Seiten
 ```
