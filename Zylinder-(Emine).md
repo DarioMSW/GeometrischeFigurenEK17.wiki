@@ -20,12 +20,13 @@ Um die Oberfläche eines Zylinders ( A ) zu berechnen, benötigt man den Radius 
 A = 2 · π · r · ( r + h )
 ```
 **Beispiel: Oberfläche Zylinder**
+
 Der Radius eines Zylinders beträgt 2m, die Höhe liegt bei 3m. Welchen Oberflächeninhalt hat der Zylinder?
 
 Lösung: Dem Text entnehmen wir die Angaben r = 2m und h = 3m. Diese Werte setzen wir in die Formel ein.
 
-* A = 2 · 3,14159 · 2m · ( 2m + 3m )
-* A = 12, 566m · ( 5m )
+* A = 2 · 3,14159 · 2m · (2m + 3m)
+* A = 12, 566m · (5m)
 * A = 62,83m2
 
 Die Oberfläche des Zylinders beträgt demnach 62,83m2
@@ -43,6 +44,13 @@ Der Radius des Zylinders sei 3cm, die Höhe 4cm. Wie groß ist dann das Volumen?
 * V = π · (3cm)2  · 4cm
 * V = 113,097cm3
 
+## Zylinder Formel: Höhe berechnen wenn Volumen und Radius bekannt sind
+
+```
+h = V / (r^2 * π)
+Höhe = Volumen : [( Radius hoch 2 ) mal Pi ]
+```
+
 **LEGENDE:**
 ```
 V: Volumen
@@ -52,5 +60,4 @@ A: Zylinderoberfläche
 u: Umfang
 G: Grundfläche
 M: Mantelfläche
-
 ```
