@@ -10,8 +10,9 @@ Im Menu findest du eine Übersicht über alle geometrischen Figuren.
 * [Rechteck (Nico)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Rechteck-(Nico))
 * [Rechtwinkliges Dreieck (Andreas)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Rechtwinkliges-Dreieck-(Andi))
 * [Trapez (Daniel)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Trapez-(Daniel))
+* [Dreieck (Michel)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Dreieck-(Michel))
 * In Arbeit:
-   * [Dreieck (Michel)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Dreieck-(Michel))
+   
    * [Kugel (Jason)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Kugel-(Jason))
    * Zylinder (Emine)
    * Würfel (Batuhan)
