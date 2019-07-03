@@ -48,8 +48,8 @@ Der Radius des Zylinders sei 3cm, die Höhe 4cm. Wie groß ist dann das Volumen?
 
 ```
 h = V / (r^2 * π)
-Höhe = Volumen : [( Radius hoch 2 ) mal Pi ]
 ```
+Höhe = Volumen : [( Radius hoch 2 ) mal Pi ]
 
 **LEGENDE:**
 ```
