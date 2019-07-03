@@ -71,6 +71,8 @@ Berechne den Umfang
 
 `U = a + b + c`
 
+
+
 `c = c1 + c2`
 
 `c = 4 cm + 3 cm`
@@ -78,9 +80,11 @@ Berechne den Umfang
 `c = 7 cm`
 
 
+
 `a = sqrt[hc^2 + c2^2]`
 `a = sqrt[5^2 cm + 3^2 cm]`
 `a = 5.83 cm`
+
 
 
 `b = sqrt[hc^2 + c1^2]`
@@ -88,6 +92,7 @@ Berechne den Umfang
 `b = sqrt[5^2 cm + 4^2 cm]`
 
 `b = 6.40 cm`
+
 
 
 `U = a + b + c`
