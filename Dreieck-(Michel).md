@@ -82,7 +82,9 @@ Berechne den Umfang
 
 
 `a = sqrt[hc^2 + c2^2]`
+
 `a = sqrt[5^2 cm + 3^2 cm]`
+
 `a = 5.83 cm`
 
 
