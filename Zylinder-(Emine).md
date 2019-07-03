@@ -65,7 +65,7 @@ G: Grundfläche
 M: Mantelfläche
 ```
 
-**Anwendungsbeispiele**
+## Anwendungsbeispiele
 
 ![Eine Cola-Dose](http://www.gbz-net.de/media/image/thumbnail/00001990_720x600.jpg)
 
