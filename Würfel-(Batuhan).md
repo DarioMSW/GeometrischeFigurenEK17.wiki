@@ -1,5 +1,5 @@
 # Würfel (Batuhan)
-![würfel](https://www.mathe-lexikon.at/media/cache/d7/6b/d76b7348abb2cd29fb63f4bac7b909cf.jpg)
+![würfel](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/68747470733a2f2f7777772e6d617468652d6c6578696b6f6e2e61742f6d656469612f63616368652f64372f36622f64373662373334386162623263643239666236336634626163376239303963662e6a7067.jfif)
 ## Umfang
 ```
 k = 12 * s
