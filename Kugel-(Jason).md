@@ -1,9 +1,10 @@
 # Kugel
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Sphere_wireframe_10deg_6r.svg/220px-Sphere_wireframe_10deg_6r.svg.png)
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Sphere_wireframe_10deg_6r.svg/1024px-Sphere_wireframe_10deg_6r.svg.png)
+Eine Kugel ist im dreidimensionalen Raum das, was im zweidimensionalen Raum ein Kreis ist.
+Ausserdem ist es in der Geometrie ist es die Kurzbezeichnung für eine Kugelfläche oder ein Kugelkörper.
 
 ## Formeln
-![](https://www.kapiert.de/media/image/76F559F1/7903A403/F4EF99F2/E140E316.png)
 ### Kugeldurchmesser
 ```
 d = 2 * r
@@ -14,6 +15,10 @@ r = Radius
 ```
 
 ### Umfang (Grosskreis)
+![](https://www.kapiert.de/media/image/76F559F1/7903A403/F4EF99F2/E140E316.png)
+
+Der Kugelumfang ist der Umfang an der breitesten Stelle der Kugel. Diese entspricht einem Kreis. Man legt sozusagen ein Massband um die geometrische Figur und misst die Breite.
+
 ``` 
 U = 2 * π * r
 ```
@@ -25,6 +30,9 @@ r = Radius
 
 ### Oberfläche
 ![](https://www.kapiert.de/media/image/D103E578/750D1C4B/62A7E359/4A6E3408.png)
+
+Vereinfacht kann man sich eine Oberfläche wie einen Mantel vorstellen, der sich um die geometrische Figur legt. Eine Zeitungsseite kann so zu einem Kegel geformt werden, wenn man sie rollt. Diese Fläche ergibt die Oberfläche.
+
 ```
 O = 4 * π * r^2
 ```
@@ -36,6 +44,9 @@ r = Radius
 
 ### Volumen
 ![](https://www.kapiert.de/media/image/85466085/33B60B86/4E62E309/15B062DC.png)
+
+Wenn man wissen möchte, wie viel Rauminhalt eine Kugel hat, so muss man das Volumen berechnen.
+
 ```
 V = 4/3 * π * r^3
 ```
@@ -81,7 +92,7 @@ r = (V / (4/3 * π))^(1/3)
 r = (268.08m³ / (4/3 * π))^(1/3)
 r = 4m
 ```
-Durchmesser berechnen
+Radius einsetzen und Durchmesser berechnen
 ```
 d = 2 * r
 d = 2 * 4m
