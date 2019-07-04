@@ -1,4 +1,4 @@
-# Kugel (Körper)
+# Kugel
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Sphere_wireframe_10deg_6r.svg/1024px-Sphere_wireframe_10deg_6r.svg.png)
 
@@ -24,6 +24,7 @@ r = Radius
 ```
 
 ### Oberfläche
+![](https://www.kapiert.de/media/image/D103E578/750D1C4B/62A7E359/4A6E3408.png)
 ```
 O = 4 * π * r^2
 ```
@@ -34,6 +35,7 @@ r = Radius
 ```
 
 ### Volumen
+![](https://www.kapiert.de/media/image/85466085/33B60B86/4E62E309/15B062DC.png)
 ```
 V = 4/3 * π * r^3
 ```
