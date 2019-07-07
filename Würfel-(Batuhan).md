@@ -22,7 +22,7 @@ V: Volumen
 s: Seitenlänge
 ```
 ## Diagonalen
-![würfel](
+![würfel](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/diagonalen.png)
 Flächendiagonale:
 ```
 d = s * sqrt[2]
@@ -30,7 +30,6 @@ d: Flächendiagonale
 s: Seitenlänge
 ```
 Raumdiagonale:
-![würfel](
 ```
 dR = s * sqrt[3]
 dR: Raumdiagonale
