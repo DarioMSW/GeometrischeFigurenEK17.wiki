@@ -37,3 +37,4 @@ s: Seitenlänge
 ```
 ## Anwendungsbeispiele
 ![würfel](https://www.jugglux.ch/media/image/b6/23/ea/unbekannt_16793_800x655_600x600.jpg)
+## Aufgaben
