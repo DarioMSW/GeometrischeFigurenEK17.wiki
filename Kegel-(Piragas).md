@@ -10,7 +10,7 @@ Ein Kegel oder Konus ist ein geometrischer Körper, der entsteht, wenn man alle 
 
 
 ```
- Grundfläche  G = π r^2
+  G = π r^2
 ```
 ```
 G= Grundfläche
@@ -21,28 +21,56 @@ r= Radius
 ## die Seitenlinie
 ![die Seitenlinie](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/seitenlinie.jpg)
 ```
-Seitenlinie s = sqrt(r^2 + h^2)
+ s = sqrt(r^2 + h^2)
+```
+```
+s= Seitenlinie
+r= Radius
+h= Höhe
 ```
 ## die Mantelfäche
 ![die Mantelfäche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/die%20mantelfl%C3%A4che.PNG)
 ```
-Mantlfläche M = π r s
+ M = π r s
+```
+```
+M=Mantelfläche
+r= Radius
+s= Seitenlinie
+π = Kreiszahl (3.14159)
 ```
 
 ## die Oberfläche
 ![die Oberfläche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/die%20oberfl%C3%A4che.PNG)
 ```
-Oberfläche O = G + M = π r^2 + π r s
+ O = G + M 
 ```
+```
+O= Oberfläche
+G= Grundfläche
+M= Mantelfläche
+```
+
+
 ## Die Volumen
 ![die Volumen](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/volumen.PNG)
 ```
-Volumen V = 1/3 g h = 1/3 π r^2 h
+ V = 1/3 G h
 ```
+```
+V= Volumen
+G= Grundfläche
+h= Höhe
+
 
 ## der Umfang
 ```
-Umfang U = 2 π r (siehe Albin Formel Kreis)
+ U = 2 π r (siehe Albin Formel Kreis)
+```
+```
+U= Umfang
+r= Radius
+π = Kreiszahl (3.14159)
 ```
 ## Anwendung
 ![die Anwendung](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/anwendungsbeeispiele.PNG)
