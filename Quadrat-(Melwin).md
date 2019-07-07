@@ -28,6 +28,16 @@ Höhe:
 h = a 
 ~~~
 
+### Die Grundeinheiten lauten wie folgt:
+
+U --> m
+
+A --> m^2
+
+d --> m
+
+h --> m
+
 ## Anwendungsbeispiele
  - Fliesen
  - Karten
