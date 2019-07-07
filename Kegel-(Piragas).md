@@ -61,6 +61,7 @@ M= Mantelfläche
 V= Volumen
 G= Grundfläche
 h= Höhe
+```
 
 
 ## der Umfang
@@ -72,6 +73,7 @@ U= Umfang
 r= Radius
 π = Kreiszahl (3.14159)
 ```
+
 ## Anwendung
 ![die Anwendung](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/anwendungsbeeispiele.PNG)
 ```
