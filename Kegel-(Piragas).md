@@ -4,9 +4,9 @@
 ![Bildergebnis fÃ¼r kegel geometrie](https://www.nienhuis.com/de/cmsdata/artikelen/fotos/4/0/400_018812/400_018812_main_or_1.jpg.img?w=800&h=800)
 ## die Grundfläche
 ![die grundfläche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/grundfl%C3%A4che.PNG)
-```
+
 Ein Kegel oder Konus ist ein geometrischer Körper, der entsteht, wenn man alle Punkte eines in einer Ebene liegenden, begrenzten und zusammenhängenden Flächenstücks geradlinig mit einem Punkt außerhalb der Ebene verbindet. Ist das Flächenstück eine Kreisscheibe, wird der Körper Kreiskegel genannt.
-```
+
 ```
  Grundfläche  G = π r^2
 ```
