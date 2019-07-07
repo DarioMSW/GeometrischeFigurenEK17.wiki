@@ -38,3 +38,13 @@ s: Seitenlänge
 ## Anwendungsbeispiele
 ![würfel](https://www.jugglux.ch/media/image/b6/23/ea/unbekannt_16793_800x655_600x600.jpg)
 ## Aufgaben
+### Aufgabe 1:
+Wie gross ist der Umfang von einem Würfel wenn s = 10cm?
+### Lösung 1:
+k = 12*s
+k = 12*10cm = 120cm
+### Aufgabe 2:
+Wie gross ist das Volumen von einem Würfel wenn s = 5cm?
+### Lösung 2:
+V = s^3
+V = 5cm^3 = 125cm
