@@ -5,33 +5,33 @@
 ## die Grundfläche
 ![die grundfläche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/grundfl%C3%A4che.PNG)
 ```
- Grundfläche  G = phi*r^2
+ Grundfläche  G = π r^2
 ```
 ## die Seitenlinie
 ![die Seitenlinie](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/seitenlinie.jpg)
 ```
-Seitenlinie s=sqrt(2) r^2 + h^2
+Seitenlinie s = sqrt(r^2 + h^2)
 ```
 ## die Mantelfäche
 ![die Mantelfäche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/die%20mantelfl%C3%A4che.PNG)
 ```
-Mantlfläche M= phi *r*s
+Mantlfläche M = π r s
 ```
 
 ## die Oberfläche
 ![die Oberfläche](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/die%20oberfl%C3%A4che.PNG)
 ```
-Oberfläche O= G+M=phi*r^2 +phi*r*s
+Oberfläche O = G + M = π r^2 + π r s
 ```
 ## Die Volumen
 ![die Volumen](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/volumen.PNG)
 ```
-Volumen V= 1/3 * g*h=1/3*phi*r^2*h
+Volumen V = 1/3 g h = 1/3 π r^2 h
 ```
 
 ## der Umfang
 ```
-Umfang U=2*phi*r (siehe Albin Formel Kreis)
+Umfang U = 2 π r (siehe Albin Formel Kreis)
 ```
 ## Anwendung
 ![die Anwendung](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/anwendungsbeeispiele.PNG)
