@@ -3,15 +3,9 @@
 
 ##   Video
 
-<html>
-  <audio controls>
-     <source src="https://studmswch.sharepoint.com/sites/Ek17_ET_und_MT/Freigegebene%20Dokumente/General/Geometrische%20Figuren/Videos/Das%20Qudrat%20(Melwin%20Steven).mp3" 
+[Qudrat (no-Video)](https://studmswch.sharepoint.com/sites/Ek17_ET_und_MT/Freigegebene%20Dokumente/General/Geometrische%20Figuren/Videos/Das%20Qudrat%20(Melwin%20Steven).mp3)
 
-     type="audio/mpeg">
-  </audio>
-</html> 
-
-
+(Fängt automatisch an zu laufen)
 ##   Quadrat Bild
 
 ![Quadrat](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/berechnung_der_diagonalen_im_quadrat2.jpg)
