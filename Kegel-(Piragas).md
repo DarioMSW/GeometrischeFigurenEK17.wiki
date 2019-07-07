@@ -12,6 +12,11 @@ Ein Kegel oder Konus ist ein geometrischer Körper, der entsteht, wenn man alle 
 ```
  Grundfläche  G = π r^2
 ```
+```
+G= Grundfläche
+r= Radius
+π = 
+
 ## die Seitenlinie
 ![die Seitenlinie](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/seitenlinie.jpg)
 ```
