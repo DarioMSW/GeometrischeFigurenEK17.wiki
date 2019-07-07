@@ -4,7 +4,7 @@
 Ein Kegel oder Konus ist ein geometrischer Körper, der entsteht, wenn man alle Punkte eines in einer Ebene liegenden, begrenzten und zusammenhängenden Flächenstücks geradlinig mit einem Punkt außerhalb der Ebene verbindet. Ist das Flächenstück eine Kreisscheibe, wird der Körper Kreiskegel genannt.
 
 ## Kegelvideo
-(https://studmswch-my.sharepoint.com/:v:/g/personal/piragas_kamalanathan_stud_msw_ch/ES9wC4cJge1Jts6GKwww4-oBVH6IS-lfVTs5wLcrLmbI0Q?e=0TWR3b)
+[Hier geht es zum Video](https://studmswch-my.sharepoint.com/:v:/g/personal/piragas_kamalanathan_stud_msw_ch/ES9wC4cJge1Jts6GKwww4-oBVH6IS-lfVTs5wLcrLmbI0Q?e=0TWR3b)
 
 
 ![Bildergebnis fÃ¼r kegel geometrie](https://www.nienhuis.com/de/cmsdata/artikelen/fotos/4/0/400_018812/400_018812_main_or_1.jpg.img?w=800&h=800)
