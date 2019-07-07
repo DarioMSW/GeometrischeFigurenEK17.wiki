@@ -15,7 +15,7 @@ O: Oberfläche
 s: Seitenlänge
 ```
 ## Volumen
-![würfel](
+![würfel](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/oberfl%C3%A4che%20gross.png)
 ```
 V = s^3
 V: Volumen
