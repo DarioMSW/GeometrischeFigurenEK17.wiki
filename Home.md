@@ -1,6 +1,6 @@
 # Geometrische Figuren
 Im Menu findest du eine Übersicht über alle geometrischen Figuren.
-* [Drachenviereck(Enis)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Drachenviereck-(Enis))
+* [Drachenviereck (Enis)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Drachenviereck-(Enis))
 * [Quader (Alex)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Quader-(Alex))
 * [Kreis (Albin)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Kreis-(Albin))
 * [Kegel (Piragas)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Kegel-(Piragas))
