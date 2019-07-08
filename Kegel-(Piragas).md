@@ -56,7 +56,7 @@ M= Mantelfläche
 ```
 
 
-## Die Volumen
+## Das Volumen
 ![die Volumen](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/volumen.PNG)
 ```
  V = 1/3 G h
