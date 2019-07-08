@@ -14,7 +14,7 @@ Ausserdem ist es in der Geometrie ist es die Kurzbezeichnung für eine Kugelflä
 d = 2 * r
 ```
 ```
-d = Durchmesser
+d = Durchmesser [m]
 r = Radius
 ```
 
@@ -27,7 +27,7 @@ Der Kugelumfang ist der Umfang an der breitesten Stelle der Kugel. Diese entspri
 U = 2 * π * r
 ```
 ```
-U = Umfang 
+U = Umfang [m]
 π = Kreiszahl (3.14159)
 r = Radius 
 ```
@@ -41,7 +41,7 @@ Vereinfacht kann man sich eine Oberfläche wie einen Mantel vorstellen, der sich
 O = 4 * π * r^2
 ```
 ```
-O = Oberfläche
+O = Oberfläche [m^2]
 π = Kreiszahl (3.14159)
 r = Radius
 ```
@@ -55,7 +55,7 @@ Wenn man wissen möchte, wie viel Rauminhalt eine Kugel hat, so muss man das Vol
 V = 4/3 * π * r^3
 ```
 ```
-V = Volumen
+V = Volumen [m^3]
 π = Kreiszahl (3.14159)
 r = Radius
 ```
