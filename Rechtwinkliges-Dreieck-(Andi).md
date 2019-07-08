@@ -7,7 +7,7 @@
 
 ### Umfang
 
-![Umfang](https://raw.githubusercontent.com/DarioMSW/GeometrischeFigurenEK17/master/umfang.png)
+![Umfang](https://github.com/DarioMSW/GeometrischeFigurenEK17/blob/master/umfang.png)
 
 `U = a + b + c`
 `U = Umfang [m]`
