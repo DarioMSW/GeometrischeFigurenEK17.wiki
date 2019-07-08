@@ -11,12 +11,10 @@ Im Menu findest du eine Übersicht über alle geometrischen Figuren.
 * [Rechtwinkliges Dreieck (Andreas)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Rechtwinkliges-Dreieck-(Andi))
 * [Trapez (Daniel)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Trapez-(Daniel))
 * [Dreieck (Michel)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Dreieck-(Michel))
-* In Arbeit:
-   
-   * [Kugel (Jason)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Kugel-(Jason))
-   * Zylinder (Emine)
-   * Würfel (Batuhan)
-   * [Pyramide (Enis & Alex)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Pyramide-(Alex-&-Enis))
+* [Kugel (Jason)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Kugel-(Jason))
+* [Zylinder (Emine)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Zylinder-(Emine))
+* [Würfel (Batuhan)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/W%C3%BCrfel-(Batuhan))
+* [Pyramide (Enis & Alex)](https://github.com/DarioMSW/GeometrischeFigurenEK17/wiki/Pyramide-(Alex-&-Enis))
 
 ## Aufgabe
 Wähle oben rechts "New Page" und erstelle eine Seite für deine Figur. Folgende Eigenschaften müssen auf deiner Seite mindestens ersichtlich sein:
