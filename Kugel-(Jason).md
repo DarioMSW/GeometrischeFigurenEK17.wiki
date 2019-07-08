@@ -1,12 +1,12 @@
 # Kugel
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Sphere_wireframe_10deg_6r.svg/220px-Sphere_wireframe_10deg_6r.svg.png)
 
+Eine Kugel ist im dreidimensionalen Raum das, was im zweidimensionalen Raum ein Kreis ist.
+Ausserdem ist es in der Geometrie ist es die Kurzbezeichnung für eine Kugelfläche oder ein Kugelkörper.
+
 ## Kugelvideo
 
 [Hier geht es zum Video](https://studmswch-my.sharepoint.com/:v:/g/personal/piragas_kamalanathan_stud_msw_ch/EX_dAtRjEd5OlIKfBSYWykkBvLvf1z2b2vT1Z20A434rZA?e=TgSI6n)
-
-Eine Kugel ist im dreidimensionalen Raum das, was im zweidimensionalen Raum ein Kreis ist.
-Ausserdem ist es in der Geometrie ist es die Kurzbezeichnung für eine Kugelfläche oder ein Kugelkörper.
 
 ## Formeln
 ### Kugeldurchmesser
