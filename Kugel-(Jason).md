@@ -88,7 +88,7 @@ V = Volumen = 268.08m³
 d = Durchmesser = ?
 ```
 #### Lösung:
-Volumen einsetzen und Radius berechnen
+Nach Radius umformen, Volumen einsetzen und Radius berechnen
 ```
 V = 4/3 * π * r^3
 (V / (4/3 * π))^(1/3) = r
