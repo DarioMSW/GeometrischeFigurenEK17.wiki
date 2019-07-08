@@ -1,6 +1,7 @@
 # Raute (Rhombus) Claudio
 
-##Video
+## Video
+
 [Video zum Rhombus/Raute](https://studmswch-my.sharepoint.com/:v:/g/personal/claudio_delcastillo_stud_msw_ch/EbLXBeRsdRVLrCIWevZ-8GcBPgfZ1rUBWKqW0SjPcwIkYQ?e=McH41M)
 
 ### Was ist eine Raute(Rhombus)?
